@@ -1,9 +1,9 @@
 {
-  "lastSync": "2026-11-28T18:08:14.670Z",
+  "lastSync": "2026-11-28T23:53:59.417Z",
   "source": "inmoweb-xml",
-  "total": 149,
+  "total": 150,
   "counts": {
-    "venta": 135,
+    "venta": 136,
     "alquiler": 14,
     "featured": 38
   },
@@ -8211,6 +8211,78 @@
         "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1605398/image/img_2099.jpg"
       ],
       "image": "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1605398/image/img_2044.jpg"
+    },
+    {
+      "id": "1600838",
+      "reference": "PIS2356",
+      "slug": "pis2356-acogedor-piso-en-el-centro-de-sitges",
+      "url": "propiedades/pis2356-acogedor-piso-en-el-centro-de-sitges.html",
+      "updatedAt": "09/06/2025 19:52",
+      "operation": "Venta",
+      "operationKey": "venta",
+      "type": "Piso",
+      "title": "ACOGEDOR PISO EN EL CENTRO DE SITGES.",
+      "description": "Encantador piso reformado en el centro de Sitges\r\nSe vende precioso piso totalmente reformado, ubicado en una tranquila planta baja en el corazón de Sitges, a pocos minutos a pie de la playa y rodeado de todos los servicios.\r\nLa vivienda dispone de 2 habitaciones, 2 baños completos, cocina equipada, suelos de parquet y carpintería de aluminio con doble acristalamiento. Está orientado al Este, lo que le aporta una agradable luz natural por las mañanas.\r\nAunque se trata de una planta baja, el acceso se realiza subiendo unos pocos escalones que llevan a un acogedor recibidor, aportando mayor privacidad. Dispone de calefacción individual eléctrica para mayor confort durante todo el año.\r\nIdeal como residencia habitual, segunda vivienda o inversión. ¡Listo para entrar a vivir![IW]",
+      "translations": {
+        "cat": {
+          "title": "ACOLLIDOR PIS AL CENTRE DE SITGES.",
+          "description": "Oportunitat única al centre de Sitges\r\nEs ven magnífic pis totalment reformat, ubicat en planta baixa al centre de Sitges, molt a prop de tots els serveis i de la platja.\r\nL'habitatge compta amb 2 habitacions i 2 banys complets, cuina equipada, terres de parquet, fusteria d'alumini amb doble vidre i orientació Est, cosa que garanteix lluminositat durant gran part del dia.\r\nIdeal com a primera residència, inversió o segon habitatge. A punt per entrar a viure![IW]"
+        },
+        "gb": {
+          "title": "COZY APARTMENT IN THE CENTER OF SITGES.",
+          "description": "Unique opportunity in the center of Sitges\r\nMagnificent, fully renovated ground-floor apartment for sale in the heart of Sitges, just steps from all amenities and the beach.\r\nThe home features 2 bedrooms and 2 full bathrooms, a fully equipped kitchen, parquet floors, aluminum frames with double glazing, and an east-facing exterior, ensuring natural light for most of the day.\r\nIdeal as a primary residence, investment, or second home. Ready to move in![IW]"
+        },
+        "es": {
+          "title": "ACOGEDOR PISO EN EL CENTRO DE SITGES.",
+          "description": "Encantador piso reformado en el centro de Sitges\r\nSe vende precioso piso totalmente reformado, ubicado en una tranquila planta baja en el corazón de Sitges, a pocos minutos a pie de la playa y rodeado de todos los servicios.\r\nLa vivienda dispone de 2 habitaciones, 2 baños completos, cocina equipada, suelos de parquet y carpintería de aluminio con doble acristalamiento. Está orientado al Este, lo que le aporta una agradable luz natural por las mañanas.\r\nAunque se trata de una planta baja, el acceso se realiza subiendo unos pocos escalones que llevan a un acogedor recibidor, aportando mayor privacidad. Dispone de calefacción individual eléctrica para mayor confort durante todo el año.\r\nIdeal como residencia habitual, segunda vivienda o inversión. ¡Listo para entrar a vivir![IW]"
+        },
+        "fr": {
+          "title": "APPARTEMENT COSY AU CENTRE DE SITGES.",
+          "description": "Opportunité unique en plein centre de Sitges\r\nMagnifique appartement en rez-de-chaussée, entièrement rénové, à vendre au cœur de Sitges, à deux pas de toutes les commodités et de la plage.\r\nL'appartement comprend 2 chambres et 2 salles de bain complètes, une cuisine entièrement équipée, du parquet, des menuiseries en aluminium avec double vitrage et une exposition est, garantissant une luminosité naturelle presque toute la journée.\r\nIdéal comme résidence principale, investissement ou résidence secondaire. Prêt à emménager ![IW]"
+        }
+      },
+      "price": 245000,
+      "priceFormatted": "245.000 €",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "area": 80,
+      "usefulArea": 75,
+      "lotSize": 0,
+      "yearBuilt": "1967",
+      "yearRemodeled": "2024",
+      "location": {
+        "zone": "AMETLLERS - POBLE SEC - CA L&acute;ANTONIET",
+        "city": "Sitges",
+        "postalCode": "08870",
+        "province": "Barcelona",
+        "country": "ES",
+        "address": "AMETLLERS - POBLE SEC - CA L&acute;ANTONIET, Sitges, 08870, Barcelona, ES"
+      },
+      "features": {
+        "parking": false,
+        "ascensor": false,
+        "piscina": false,
+        "balcon": false,
+        "terraza": false,
+        "vistasAlMar": false
+      },
+      "tags": [],
+      "featured": false,
+      "images": [
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1600838/image/8f2b239d-9e04-4f37-a75e-f3a8cba53afc.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1600838/image/49b6f931-eccb-4e97-b454-e237845a80ef.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1600838/image/99751005-1af3-42a6-ac83-99514209042b.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1600838/image/eb1bce1b-4022-4a9e-821f-dfe963e7c935.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1600838/image/6fe65d5a-f43f-48d3-b5bc-d044ed16c13f.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1600838/image/238307c7-9b35-48b8-8f32-ea29f1c23c46.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1600838/image/3587e5c8-e76a-45ad-8fc4-cc3bd9ef14a8.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1600838/image/867e6a61-7bcb-4fea-a7c3-69691cefa295.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1600838/image/03856e1a-f9ad-45da-ac00-5d6decc73f44.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1600838/image/ad1f0ab0-76a5-4657-83fe-432fe81f68f6.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1600838/image/61938282-2210-4f89-b66c-b49859853f89.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1600838/image/628b66ea-48b7-4c8c-8f9b-06bea5b7b6b3.jpg"
+      ],
+      "image": "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1600838/image/8f2b239d-9e04-4f37-a75e-f3a8cba53afc.jpg"
     },
     {
       "id": "1577313",
