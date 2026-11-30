@@ -24,6 +24,7 @@ Allow: /
 # Evitar indexación de scripts internos o plantillas parciales
 Disallow: /components/
 Disallow: /send-mail.php
+Disallow: /sync-inmoweb.php
 
 Sitemap: https://www.fincasmaricel.com/sitemap.xml
 
