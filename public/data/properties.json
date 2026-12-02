@@ -1,11 +1,11 @@
 {
-  "lastSync": "2026-12-01T06:43:54.816Z",
+  "lastSync": "2026-12-02T04:10:25.594Z",
   "source": "inmoweb-xml",
-  "total": 150,
+  "total": 149,
   "counts": {
-    "venta": 136,
+    "venta": 135,
     "alquiler": 14,
-    "featured": 38
+    "featured": 37
   },
   "properties": [
     {
@@ -1418,7 +1418,7 @@
       "reference": "PIS2572",
       "slug": "pis2572-acogedor-piso-con-piscina-comunitaria-en-el-vinyet",
       "url": "propiedades/pis2572-acogedor-piso-con-piscina-comunitaria-en-el-vinyet.html",
-      "updatedAt": "21/11/2026 13:14",
+      "updatedAt": "01/12/2026 12:28",
       "operation": "Venta",
       "operationKey": "venta",
       "type": "Piso",
@@ -5513,100 +5513,6 @@
         "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1740354/image/img_4218.jpg"
       ],
       "image": "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1740354/image/7e576b84-b988-4089-aa45-31e81f89d6d7.jpg"
-    },
-    {
-      "id": "1740023",
-      "reference": "ATC2493",
-      "slug": "atc2493-atico-en-poble-sec-sitges",
-      "url": "propiedades/atc2493-atico-en-poble-sec-sitges.html",
-      "updatedAt": "24/11/2026 10:30",
-      "operation": "Venta",
-      "operationKey": "venta",
-      "type": "Ático",
-      "title": "ÁTICO EN POBLE SEC - SITGES",
-      "description": "Ático con vistas al mar y gran potencial en la zona de Poble Sec, una ubicación cómoda y bien conectada, a pocos minutos del centro y de todos los servicios.\r\n\r\nLa vivienda dispone de 89 m² construidos y destaca por su luminosidad, privacidad y excelente orientación sur. El salón-comedor se abre a una agradable terraza de aproximadamente 10 m² con vistas despejadas al mar, perfecta para disfrutar del clima mediterráneo.\r\n\r\nActualmente cuenta con 4 habitaciones (3 dobles y 1 individual), varias de ellas con armarios empotrados, además de una práctica galería destinada a lavadero y almacenaje. La distribución ofrece múltiples posibilidades de reforma y personalización, incluyendo la opción de ampliar la zona de día integrando una de las habitaciones al salón.\r\n\r\nFinca sin ascensor construida en 1970, tiene la ITE favorable y acceso a una terraza comunitaria superior con espectaculares vistas al mar, la iglesia y el casco urbano de Sitges.\r\n\r\nCaracterísticas principales:\r\n✔ 89 m² construidos\r\n✔ Ático muy luminoso\r\n✔ Terraza de 10 m² con vistas al mar\r\n✔ 4 habitaciones\r\n✔ 1 baño\r\n✔ Armarios empotrados\r\n✔ Orientación sur\r\n✔ Calefacción individual de gas natural\r\n✔ Finca con ITE favorable\r\n✔ Terraza comunitaria con vistas panorámicas\r\n\r\nUna propiedad con encanto y muchísimas posibilidades, ideal para crear una vivienda única en una de las zonas más demandadas de Sitges.\r\n\r\nCláusula de Transparencia y Desglose de Gastos (Ley 10/2025)\r\nEn cumplimiento de la Ley 10/2025, de 28 de diciembre, y demás normativa vigente, se informa de que el precio indicado no incluye los gastos e impuestos derivados de la adquisición:\r\nITP: Según los tipos vigentes en Cataluña: 10% hasta 600.000 €, 11% de 600.001 € a 900.000 €, 12% de 900.001 € a 1.500.000 € y 13% para importes superiores. Podrán aplicarse tipos reducidos del 5% o 7% según las circunstancias del comprador. Se calculará sobre el mayor valor entre el valor de referencia y el precio de venta.\r\nNotaría: Según el arancel oficial del Real Decreto 1426/1989.\r\nRegistro de la Propiedad: Según el arancel oficial del Real Decreto 1427/1989.\r\nGestoría: Aproximadamente 350 € + IVA.\r\nHonorarios de la agencia vendedora: Incluidos en el precio de venta (PVP).\r\nLa vivienda se vende sin muebles.\r\nPropiedad, gran tenedor: ___\r\nAICAT: 13.671\r\nAPI: 4.120[IW]",
-      "translations": {
-        "cat": {
-          "title": "ÀTIC A POBLE SEC - SITGES",
-          "description": "Àtic amb vistes al mar i gran potencial a la zona del Poble Sec, una ubicació còmoda i ben connectada, a pocs minuts del centre i de tots els serveis.\r\n\r\nL'habitatge disposa de 89 m² construïts i destaca per la seva lluminositat, privadesa i excel·lent orientació sud. El saló-menjador s'obre a una agradable terrassa d'aproximadament 10 m² amb vistes clares al mar, perfecta per gaudir del clima mediterrani.\r\n\r\nActualment compta amb 4 habitacions (3 dobles i 1 individual), diverses amb armaris encastats, a més d'una pràctica galeria destinada a safareig i emmagatzematge. La distribució ofereix múltiples possibilitats de reforma i personalització, incloent l'opció d'ampliar la zona de dia integrant una de les habitacions al saló.\r\n\r\nFinca sense ascensor construïda al 1970, té la ITE favorable i accés a una terrassa comunitària superior amb espectaculars vistes al mar, l'església i el nucli urbà de Sitges.\r\n\r\nCaracterístiques principals:\r\n✔ 89 m² construïts\r\n✔ Àtic molt lluminós\r\n✔ Terrassa de 10 m² amb vistes al mar\r\n✔ 4 habitacions\r\n✔ 1 bany\r\n✔ Armaris encastats\r\n✔ Orientació sud\r\n✔ Calefacció individual de gas natural\r\n✔ Finca amb ITE favorable\r\n✔ Terrassa comunitària amb vistes panoràmiques\r\n\r\nUna propietat amb encant i moltíssimes possibilitats, ideal per crear un habitatge únic en una de les zones més demandades de Sitges.[IW]"
-        },
-        "gb": {
-          "title": "PENTHOUSE IN POBLE SEC - SITGES",
-          "description": "Penthouse with sea views and great potential in the Poble Sec area, a convenient and well-connected location, just minutes from the town center and all amenities.\r\n\r\nThe apartment has 89 m² of living space and stands out for its brightness, privacy, and excellent southern orientation. The living-dining room opens onto a pleasant terrace of approximately 10 m² with unobstructed sea views, perfect for enjoying the Mediterranean climate.\r\n\r\nCurrently, it has 4 bedrooms (3 doubles and 1 single), several with built-in wardrobes, as well as a practical utility room for laundry and storage. The layout offers multiple possibilities for renovation and personalization, including the option of expanding the living area by integrating one of the bedrooms into the living room.\r\n\r\nThe building, constructed in 1970, does not have an elevator, has a favorable building inspection report (ITE), and offers access to a communal rooftop terrace with spectacular views of the sea, the church, and the town center of Sitges.\r\n\r\nMain features:\r\n✔ 89 m² built\r\n✔ Very bright penthouse\r\n✔ 10 m² terrace with sea views\r\n✔ 4 bedrooms\r\n✔ 1 bathroom\r\n✔ Built-in wardrobes\r\n✔ South-facing\r\n✔ Individual natural gas heating\r\n✔ Building with a favorable ITE (Technical Building Inspection) report\r\n✔ Communal terrace with panoramic views\r\n\r\nA charming property with enormous potential, ideal for creating a unique home in one of the most sought-after areas of Sitges.[IW]"
-        },
-        "es": {
-          "title": "ÁTICO EN POBLE SEC - SITGES",
-          "description": "Ático con vistas al mar y gran potencial en la zona de Poble Sec, una ubicación cómoda y bien conectada, a pocos minutos del centro y de todos los servicios.\r\n\r\nLa vivienda dispone de 89 m² construidos y destaca por su luminosidad, privacidad y excelente orientación sur. El salón-comedor se abre a una agradable terraza de aproximadamente 10 m² con vistas despejadas al mar, perfecta para disfrutar del clima mediterráneo.\r\n\r\nActualmente cuenta con 4 habitaciones (3 dobles y 1 individual), varias de ellas con armarios empotrados, además de una práctica galería destinada a lavadero y almacenaje. La distribución ofrece múltiples posibilidades de reforma y personalización, incluyendo la opción de ampliar la zona de día integrando una de las habitaciones al salón.\r\n\r\nFinca sin ascensor construida en 1970, tiene la ITE favorable y acceso a una terraza comunitaria superior con espectaculares vistas al mar, la iglesia y el casco urbano de Sitges.\r\n\r\nCaracterísticas principales:\r\n✔ 89 m² construidos\r\n✔ Ático muy luminoso\r\n✔ Terraza de 10 m² con vistas al mar\r\n✔ 4 habitaciones\r\n✔ 1 baño\r\n✔ Armarios empotrados\r\n✔ Orientación sur\r\n✔ Calefacción individual de gas natural\r\n✔ Finca con ITE favorable\r\n✔ Terraza comunitaria con vistas panorámicas\r\n\r\nUna propiedad con encanto y muchísimas posibilidades, ideal para crear una vivienda única en una de las zonas más demandadas de Sitges.\r\n\r\nCláusula de Transparencia y Desglose de Gastos (Ley 10/2025)\r\nEn cumplimiento de la Ley 10/2025, de 28 de diciembre, y demás normativa vigente, se informa de que el precio indicado no incluye los gastos e impuestos derivados de la adquisición:\r\nITP: Según los tipos vigentes en Cataluña: 10% hasta 600.000 €, 11% de 600.001 € a 900.000 €, 12% de 900.001 € a 1.500.000 € y 13% para importes superiores. Podrán aplicarse tipos reducidos del 5% o 7% según las circunstancias del comprador. Se calculará sobre el mayor valor entre el valor de referencia y el precio de venta.\r\nNotaría: Según el arancel oficial del Real Decreto 1426/1989.\r\nRegistro de la Propiedad: Según el arancel oficial del Real Decreto 1427/1989.\r\nGestoría: Aproximadamente 350 € + IVA.\r\nHonorarios de la agencia vendedora: Incluidos en el precio de venta (PVP).\r\nLa vivienda se vende sin muebles.\r\nPropiedad, gran tenedor: ___\r\nAICAT: 13.671\r\nAPI: 4.120[IW]"
-        },
-        "fr": {
-          "title": "PENTHOUSE À POBLE SEC - SITGES",
-          "description": "Penthouse avec vue mer et fort potentiel dans le quartier de Poble Sec, emplacement idéal et bien desservi, à quelques minutes du centre-ville et de toutes les commodités.\r\n\r\nCet appartement de 89 m² habitables se distingue par sa luminosité, son intimité et son excellente orientation sud. Le séjour/salle à manger s'ouvre sur une agréable terrasse d'environ 10 m² offrant une vue mer imprenable, parfaite pour profiter du climat méditerranéen.\r\n\r\nActuellement, il comprend 4 chambres (3 doubles et 1 simple), dont plusieurs avec placards intégrés, ainsi qu'une buanderie pratique avec rangements. Son agencement offre de nombreuses possibilités de rénovation et de personnalisation, notamment l'option d'agrandir l'espace de vie en intégrant une des chambres au séjour.\r\n\r\nL'immeuble, construit en 1970, ne dispose pas d'ascenseur, bénéficie d'un rapport d'inspection technique favorable (ITE) et donne accès à une terrasse commune sur le toit offrant une vue spectaculaire sur la mer, l'église et le centre-ville de Sitges.\r\n\r\nCaractéristiques principales :\r\n\r\n✔ 89 m² habitables\r\n✔ Penthouse très lumineux\r\n✔ Terrasse de 10 m² avec vue mer\r\n✔ 4 chambres\r\n✔ 1 salle de bain\r\n✔ Placards intégrés\r\n✔ Exposition sud\r\n✔ Chauffage individuel au gaz naturel\r\n✔ Immeuble ayant reçu un certificat de conformité technique (CCT) favorable\r\n✔ Terrasse commune avec vue panoramique\r\n\r\nUn bien de charme au potentiel immense, idéal pour créer un intérieur unique dans l'un des quartiers les plus prisés de Sitges.[IW]"
-        }
-      },
-      "price": 315000,
-      "priceFormatted": "315.000 €",
-      "bedrooms": 4,
-      "bathrooms": 1,
-      "area": 76,
-      "usefulArea": 75,
-      "lotSize": 0,
-      "yearBuilt": "1970",
-      "yearRemodeled": "",
-      "location": {
-        "zone": "ELS MOLINS - OBSERVATORIO - PINS VENS",
-        "city": "Sitges",
-        "postalCode": "08870",
-        "province": "Barcelona",
-        "country": "ES",
-        "address": "ELS MOLINS - OBSERVATORIO - PINS VENS, Sitges, 08870, Barcelona, ES"
-      },
-      "features": {
-        "parking": false,
-        "ascensor": false,
-        "piscina": false,
-        "balcon": false,
-        "terraza": false,
-        "vistasAlMar": false
-      },
-      "tags": [
-        "Disponible"
-      ],
-      "featured": true,
-      "images": [
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1740023/image/img_4356.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1740023/image/img_4348.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1740023/image/atc2493--hs.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1740023/image/img_4358.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1740023/image/img_4351.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1740023/image/plane_77076600-5375-11f1-af5b-0a58a9feac02.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1740023/image/img_4349.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1740023/image/img_4357.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1740023/image/img_4352_2.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1740023/image/img_4354.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1740023/image/img_4344.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1740023/image/img_4347.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1740023/image/img_4346.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1740023/image/plane_e7a9eec8-5375-11f1-af5b-0a58a9feac02.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1740023/image/img_4335.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1740023/image/img_4332.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1740023/image/plane_3450d6b0-5376-11f1-af5b-0a58a9feac02.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1740023/image/img_4336.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1740023/image/img_4341.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1740023/image/img_4338.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1740023/image/plane_01c435ca-5376-11f1-af5b-0a58a9feac02.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1740023/image/img_4337.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1740023/image/img_4343.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1740023/image/img_4333.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1740023/image/plane_871bf122-5376-11f1-af5b-0a58a9feac02.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1740023/image/img_4334.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1740023/image/plane_86e56490-5376-11f1-af5b-0a58a9feac02.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1740023/image/plane_6e23872a-5376-11f1-af5b-0a58a9feac02.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1740023/image/img_4331.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1740023/image/plane_58f6a1fc-5376-11f1-af5b-0a58a9feac02.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1740023/image/img_4359.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1740023/image/doc1-1.jpg"
-      ],
-      "image": "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1740023/image/img_4356.jpg"
     },
     {
       "id": "1737128",
