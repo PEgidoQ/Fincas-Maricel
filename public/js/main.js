@@ -27,8 +27,11 @@
     const STORAGE_KEY = 'fincas_maricel_cookie_consent';
     if (localStorage.getItem(STORAGE_KEY)) {
       bar.hidden = true;
+      document.body.classList.remove('has-cookie-bar');
       return;
     }
+
+    document.body.classList.add('has-cookie-bar');
 
     bar.querySelectorAll('[data-cookie-action]').forEach((btn) => {
       btn.addEventListener('click', () => {
@@ -37,6 +40,7 @@
           localStorage.setItem(STORAGE_KEY, action);
         }
         bar.hidden = true;
+        document.body.classList.remove('has-cookie-bar');
       });
     });
   }

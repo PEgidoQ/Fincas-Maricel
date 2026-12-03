@@ -511,7 +511,7 @@ function fm_build_property_html($prop, $prevProp, $nextProp) {
             try {
               const res = await fetch('../send-mail.php', { method: 'POST', body: new FormData(form) });
               const data = await res.json();
-              if (res.ok && data.success) { fb.textContent = '¡Solicitud enviada! Nuestro equipo te responderá muy pronto.'; fb.className = 'single-inquiry__feedback is-success'; form.reset(); }
+              if (res.ok && data.success) { window.location.href = '/pages/gracias/'; return; }
               else { throw new Error(data.message || 'No se pudo enviar la solicitud.'); }
             } catch (err) { fb.textContent = err.message || 'Error al enviar la solicitud.'; fb.className = 'single-inquiry__feedback is-error'; }
             finally { if (submitBtn) submitBtn.disabled = false; }
@@ -747,6 +747,9 @@ try {
         foreach ($staticPages as $sp) {
             $urls[] = '  <url><loc>' . $baseUrl . '/' . ($folder ? $folder . '/' : '') . $sp . '</loc></url>';
         }
+    }
+    foreach (['pages/legal/aviso-legal/', 'pages/legal/politica-de-privacidad/', 'pages/legal/politica-de-cookies/'] as $lp) {
+        $urls[] = '  <url><loc>' . $baseUrl . '/' . $lp . '</loc></url>';
     }
     foreach ($properties as $p) {
         $urls[] = '  <url><loc>' . $baseUrl . '/' . $p['url'] . '</loc></url>';

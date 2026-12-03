@@ -7,6 +7,7 @@
  * - type = 'contacto'   (Página de contacto)
  * - type = 'tasacion'   (Pop-up de tasación gratuita en Venda)
  * - type = 'propiedad'  (Formulario de consulta en cada ficha de inmueble)
+ * - type = 'llamada'    (Botón flotante de teléfono fuera de horario)
  * - type = 'newsletter' (Suscripción del footer)
  */
 
@@ -49,16 +50,21 @@ $mensaje        = isset($_POST['message']) ? trim(strip_tags($_POST['message']))
 // Validaciones según tipo de formulario
 $errores = [];
 
-if (empty($email) || !filter_var($email, FILTER_VALIDATE_EMAIL)) {
-    $errores[] = 'El correo electrónico no es válido.';
+if ($type !== 'llamada') {
+    if (empty($email) || !filter_var($email, FILTER_VALIDATE_EMAIL)) {
+        $errores[] = 'El correo electrónico no es válido.';
+    }
 }
 
 if ($type !== 'newsletter') {
     if (empty($nombre)) {
         $errores[] = 'El campo nombre es obligatorio.';
     }
-    if ($type === 'contacto' && empty($phone)) {
+    if (($type === 'contacto' || $type === 'llamada') && empty($phone)) {
         $errores[] = 'El teléfono es obligatorio.';
+    }
+    if ($type === 'llamada' && empty($topic)) {
+        $errores[] = 'Debe seleccionar un motivo de llamada.';
     }
     if ($type === 'propiedad' && empty($mensaje)) {
         $errores[] = 'Debe escribir un mensaje.';
@@ -89,6 +95,11 @@ switch ($type) {
         $titulo_correo = 'Nueva Consulta sobre Propiedad';
         $ref_tag       = $reference ? " [Ref. $reference]" : '';
         $asunto_texto  = "Consulta Inmueble$ref_tag: $nombre";
+        break;
+    case 'llamada':
+        $titulo_correo = 'Solicitud de Llamada (Fuera de Horario)';
+        $tema_tag      = $topic ? " ($topic)" : '';
+        $asunto_texto  = "Solicitud de Llamada: $nombre$tema_tag";
         break;
     case 'contacto':
     default:
@@ -128,7 +139,8 @@ if ($phone !== '') {
     $addRow('Teléfono:', '<a href="tel:' . htmlspecialchars($phone) . '" style="color: #9b1e2e; text-decoration: none;">' . htmlspecialchars($phone) . '</a>', false);
 }
 if ($topic !== '') {
-    $addRow('Tema:', htmlspecialchars($topic), true);
+    $labelTopic = $type === 'llamada' ? 'Motivo de llamada:' : 'Tema:';
+    $addRow($labelTopic, htmlspecialchars($topic), true);
 }
 
 $bloqueMensaje = '';
@@ -181,7 +193,9 @@ $cabeceras[] = 'Message-ID: ' . $messageId;
 $cabeceras[] = 'MIME-Version: 1.0';
 $cabeceras[] = 'Content-type: text/html; charset=UTF-8';
 $cabeceras[] = 'From: Fincas Maricel Web <' . $remitente_sistema . '>';
-$cabeceras[] = 'Reply-To: ' . $replyName . ' <' . $email . '>';
+if ($email !== '') {
+    $cabeceras[] = 'Reply-To: ' . $replyName . ' <' . $email . '>';
+}
 $cabeceras[] = 'Return-Path: <' . $remitente_sistema . '>';
 $cabeceras[] = 'X-Priority: 3';
 $cabeceras[] = 'X-Mailer: PHP/' . phpversion();
