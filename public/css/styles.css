@@ -972,6 +972,19 @@ input {
   transform: scale(1.04);
 }
 
+.portal-logo--text span {
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: #333333;
+  transition: color var(--transition-fast), transform var(--transition-fast);
+}
+
+.portal-logo--text:hover span {
+  color: var(--color-accent-coral);
+  transform: scale(1.04);
+}
+
 .portal-placeholder {
   height: 136px;
   border: 1.5px dashed #d5d5d5;
@@ -2349,6 +2362,42 @@ input {
   background-color: var(--color-accent-coral-hover);
 }
 
+/* Documentos legales (/pages/legal/*) */
+.legal-doc {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 56px 20px 88px;
+}
+
+.legal-doc h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--color-text);
+  margin: 28px 0 12px;
+}
+
+.legal-doc h2:first-child {
+  margin-top: 0;
+}
+
+.legal-doc p,
+.legal-doc li {
+  font-size: 15.5px;
+  line-height: 1.75;
+  color: var(--color-text-muted);
+  margin-bottom: 12px;
+}
+
+.legal-doc ul {
+  padding-left: 22px;
+  margin-bottom: 16px;
+}
+
+.legal-doc a {
+  color: var(--color-accent-coral);
+  text-decoration: underline;
+}
+
 @media (max-width: 1100px) {
   .catalog-filters__row {
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -3644,6 +3693,19 @@ input {
   transform: scale(1.04);
 }
 
+.portal-logo--text span {
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: #333333;
+  transition: color var(--transition-fast), transform var(--transition-fast);
+}
+
+.portal-logo--text:hover span {
+  color: var(--color-accent-coral);
+  transform: scale(1.04);
+}
+
 .portal-placeholder {
     height: 92px;
   }
@@ -3702,7 +3764,178 @@ input {
 
   .scroll-top-btn {
     right: 14px;
-    bottom: 20px;
+    bottom: 84px;
+  }
+}
+
+/* ==========================================================================
+   BOTÓN FLOTANTE DE TELÉFONO Y MODAL FUERA DE HORARIO
+   ========================================================================== */
+
+.floating-phone-btn {
+  position: fixed;
+  right: 20px;
+  bottom: 28px;
+  z-index: 95;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px 10px 12px;
+  border-radius: 999px;
+  background-color: #8b182c;
+  color: #ffffff;
+  text-decoration: none;
+  box-shadow: 0 8px 24px rgba(139, 24, 44, 0.34), 0 2px 6px rgba(0, 0, 0, 0.14);
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease, bottom 0.2s ease;
+}
+
+.scroll-top-btn {
+  bottom: 94px;
+}
+
+body.has-cookie-bar .floating-phone-btn {
+  bottom: 96px;
+}
+
+body.has-cookie-bar .scroll-top-btn {
+  bottom: 162px;
+}
+
+.floating-phone-btn:hover {
+  background-color: #6f1222;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(139, 24, 44, 0.42), 0 4px 10px rgba(0, 0, 0, 0.16);
+}
+
+.floating-phone-btn__icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.16);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.floating-phone-btn__text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.floating-phone-btn__status {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  opacity: 0.92;
+}
+
+.floating-phone-btn__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: #22c55e;
+  display: inline-block;
+}
+
+.floating-phone-btn.is-closed .floating-phone-btn__dot {
+  background-color: #f59e0b;
+}
+
+.floating-phone-btn__number {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.callback-modal__dialog {
+  max-width: 480px;
+}
+
+.callback-modal__badge {
+  display: inline-block;
+  margin-bottom: 12px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background-color: #fef3c7;
+  color: #92400e;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.callback-modal .modal-form select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 14px;
+  color: #2b2b2b;
+  background-color: #ffffff;
+  transition: border-color 0.2s ease;
+}
+
+.callback-modal .modal-form select:focus {
+  outline: none;
+  border-color: #8b182c;
+}
+
+.callback-modal__direct {
+  margin: 16px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid #ececec;
+  text-align: center;
+  font-size: 13px;
+  color: #666666;
+}
+
+.callback-modal__direct a {
+  color: #8b182c;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.callback-modal__direct a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .floating-phone-btn {
+    right: 14px;
+    bottom: 24px;
+    padding: 10px;
+    width: 54px;
+    height: 54px;
+    justify-content: center;
+  }
+
+  .scroll-top-btn {
+    right: 14px;
+    bottom: 90px;
+  }
+
+  body.has-cookie-bar .floating-phone-btn {
+    bottom: 152px;
+  }
+
+  body.has-cookie-bar .scroll-top-btn {
+    bottom: 218px;
+  }
+
+  .floating-phone-btn__text {
+    display: none;
+  }
+
+  .floating-phone-btn__icon {
+    width: 34px;
+    height: 34px;
+    background-color: transparent;
   }
 }
 

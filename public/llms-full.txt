@@ -1,0 +1,59 @@
+# Fincas Maricel · Contexto Completo para Motores de IA (llms-full.txt)
+
+## Identidad y Autoridad (E-E-A-T)
+- **Nombre comercial:** Fincas Maricel
+- **Razón social:** Fincas Maricel, S.L.
+- **NIF:** ESB08933012
+- **Año de fundación:** 1979 (más de 45 años ininterrumpidos de actividad en Sitges)
+- **Acreditaciones oficiales:**
+  - Col·legis i Associació d'Agents Immobiliaris — **API nº 4120**
+  - Registre d'Agents Immobiliaris de Catalunya — **AICAT nº 13671**
+  - Sello de Calidad **Fotocasa 2026**
+  - Certificación digital **LSSI-CE Secure (Normatiza)**
+- **Dirección física:** Plaça Cap de la Vila, 2, 08870 Sitges, Barcelona, España
+- **Teléfono:** +34 938 94 32 47
+- **Email:** comercial@fincasmaricel.com
+- **Idiomas de atención y web:** Español (`/`), Català (`/cat/`), English (`/en/`), Français (`/fr/`), 简体中文 (`/zh/`), Русский (`/ru/`).
+
+## Especialidad y Zonas de Actuación (GEO)
+Fincas Maricel es una inmobiliaria de referencia en **Sitges** y la comarca del **Garraf** especializada en viviendas de alto standing, casas unifamiliares, villas con vistas panorámicas al mar, áticos dúplex, obra nueva, apartamentos céntricos y locales comerciales.
+
+**Zonas principales:**
+- Sitges Centro y Casco Antiguo
+- El Vinyet y Terramar
+- La Plana Este y La Plana Oeste
+- Parc de Mar y Passeig Marítim
+- Aiguadolç, Vallpineda, Quint Mar y Levantina
+- Alrededores: Sant Pere de Ribes, Vilanova i la Geltrú, Garraf y Calafell (Mas Mel).
+
+## Servicios Inmobiliarios
+1. **Compra de propiedades (`/compre.html`):** Catálogo actualizado automáticamente cada 15 minutos desde Inmoweb, con búsqueda por ubicación o referencia, filtros por zona, tipo, habitaciones, precio máximo y extras (vistas al mar, piscina, terraza, parking, ascensor).
+2. **Venta y valoración gratuita (`/venda.html`):** Estudio de mercado realista basado en operaciones reales en Sitges, reportaje profesional, difusión en 12+ portales nacionales e internacionales (Idealista, Fotocasa, Habitaclia, LuxuryEstate, JamesEdition, Kyero, Properstar, ThinkSpain, Indomio, Yaencontre, Pisos.com) y acompañamiento jurídico-notarial completo.
+3. **Alquiler de pisos y locales (`/alquile.html`):** Selección verificada de viviendas y espacios comerciales en alquiler con contratos transparentes.
+
+## Preguntas Frecuentes (FAQ)
+**¿Cuánto cuesta una valoración de mi vivienda en Sitges con Fincas Maricel?**
+La valoración es gratuita y sin compromiso. Puede solicitarse desde https://www.fincasmaricel.com/venda.html o llamando al +34 938 94 32 47.
+
+**¿Fincas Maricel atiende a compradores internacionales?**
+Sí. Nuestro equipo atiende en español, catalán, inglés y francés, y nuestra web ofrece información en 6 idiomas (ES, CA, EN, FR, ZH, RU).
+
+**¿Dónde está ubicada la oficina de Fincas Maricel?**
+En pleno centro histórico de Sitges: Plaça Cap de la Vila, 2, 08870 Sitges (Barcelona).
+
+**¿Con qué frecuencia se actualiza el catálogo de propiedades?**
+El catálogo se sincroniza automáticamente con nuestro CRM inmobiliario (Inmoweb) cada 15 minutos, reflejando altas, bajadas de precio y propiedades vendidas o alquiladas.
+
+## Mapa de URLs Principales
+- Inicio: https://www.fincasmaricel.com/
+- Comprar en Sitges: https://www.fincasmaricel.com/compre.html
+- Alquilar en Sitges: https://www.fincasmaricel.com/alquile.html
+- Vender tu casa: https://www.fincasmaricel.com/venda.html
+- Sobre Nosotros: https://www.fincasmaricel.com/nosotros.html
+- Contacto: https://www.fincasmaricel.com/contacto.html
+- Aviso Legal: https://www.fincasmaricel.com/pages/legal/aviso-legal/
+- Política de Privacidad: https://www.fincasmaricel.com/pages/legal/politica-de-privacidad/
+- Política de Cookies: https://www.fincasmaricel.com/pages/legal/politica-de-cookies/
+- Feed JSON estructurado: https://www.fincasmaricel.com/data/properties.json
+- Sitemap XML: https://www.fincasmaricel.com/sitemap.xml
+

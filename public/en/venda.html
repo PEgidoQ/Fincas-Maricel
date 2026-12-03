@@ -17,7 +17,7 @@
     <!-- Hoja de estilos principal -->
     <link rel="stylesheet" href="../css/styles.css" />
           <link rel="icon" type="image/png" href="../assets/cropped-Icon-Circle-scaled-1.png" />
-                                                                                              <!-- SEO:START -->
+                                                                                                  <!-- SEO:START -->
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href="https://www.fincasmaricel.com/en/venda.html" />
     <link rel="alternate" hreflang="es" href="https://www.fincasmaricel.com/venda.html" />
@@ -200,7 +200,7 @@
 
           <label class="modal-form__consent">
             <input type="checkbox" id="val-privacy" required />
-            <span>He leído y acepto la <a href="#privacidad">Política de Privacidad</a>.</span>
+            <span>He leído y acepto la <a href="/pages/legal/politica-de-privacidad/">Política de Privacidad</a>.</span>
           </label>
 
           <button type="submit" class="modal-form__submit">Enviar solicitud</button>
@@ -238,7 +238,7 @@
           Este sitio web utiliza cookies propias y de terceros para ofrecerle una mejor experiencia de
           navegación y analizar el tráfico. Puede aceptar todas las cookies, rechazarlas o configurar
           sus preferencias en cualquier momento consultando nuestra
-          <a href="#cookies">Política de Cookies</a>.
+          <a href="/pages/legal/politica-de-cookies/">Política de Cookies</a>.
         </p>
         <div class="cookie-bar__actions">
           <button type="button" class="cookie-bar__btn cookie-bar__btn--primary" data-cookie-action="accept">
@@ -377,9 +377,8 @@
               const res = await fetch('../send-mail.php', { method: 'POST', body: formData });
               const data = await res.json();
               if (res.ok && data.success) {
-                feedback.textContent = '¡Solicitud enviada! Nos pondremos en contacto contigo muy pronto.';
-                feedback.className = 'modal-form__feedback is-success';
-                form.reset();
+                window.location.href = '/pages/gracias/';
+                return;
               } else {
                 throw new Error(data.message || 'No se pudo enviar la solicitud.');
               }

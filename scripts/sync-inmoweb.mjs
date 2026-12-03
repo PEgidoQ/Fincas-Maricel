@@ -768,9 +768,8 @@ function buildPropertyPageHtml(prop, prevProp, nextProp) {
               const res = await fetch('../send-mail.php', { method: 'POST', body: new FormData(form) });
               const data = await res.json();
               if (res.ok && data.success) {
-                fb.textContent = '¡Solicitud enviada! Nuestro equipo te responderá muy pronto.';
-                fb.className = 'single-inquiry__feedback is-success';
-                form.reset();
+                window.location.href = '/pages/gracias/';
+                return;
               } else {
                 throw new Error(data.message || 'No se pudo enviar la solicitud.');
               }
@@ -869,8 +868,14 @@ function syncPropertyPages(properties) {
       staticUrls.push(`  <url><loc>${baseUrl}/${folder ? `${folder}/` : ''}${page}</loc></url>`);
     }
   }
+  const legalPages = [
+    'pages/legal/aviso-legal/',
+    'pages/legal/politica-de-privacidad/',
+    'pages/legal/politica-de-cookies/',
+  ];
   const urls = [
     ...staticUrls,
+    ...legalPages.map((lp) => `  <url><loc>${baseUrl}/${lp}</loc></url>`),
     ...properties.map((p) => `  <url><loc>${baseUrl}/${p.url}</loc></url>`),
   ];
   const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`;
