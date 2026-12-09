@@ -34,18 +34,35 @@ const DEFAULT_FEED_URL =
 // Utilidades ligeras de parseo XML y HTML
 // ============================================================================
 
+const HTML_NAMED_ENTITIES = {
+  amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ',
+  acute: "'", rsquo: "'", lsquo: "'", ldquo: '"', rdquo: '"',
+  Aacute: 'Á', aacute: 'á', Eacute: 'É', eacute: 'é', Iacute: 'Í', iacute: 'í',
+  Oacute: 'Ó', oacute: 'ó', Uacute: 'Ú', uacute: 'ú',
+  Agrave: 'À', agrave: 'à', Egrave: 'È', egrave: 'è', Igrave: 'Ì', igrave: 'ì',
+  Ograve: 'Ò', ograve: 'ò', Ugrave: 'Ù', ugrave: 'ù',
+  Auml: 'Ä', auml: 'ä', Euml: 'Ë', euml: 'ë', Iuml: 'Ï', iuml: 'ï',
+  Ouml: 'Ö', ouml: 'ö', Uuml: 'Ü', uuml: 'ü',
+  Ccedil: 'Ç', ccedil: 'ç', Ntilde: 'Ñ', ntilde: 'ñ',
+  ordm: 'º', ordf: 'ª', euro: '€', middot: '·',
+};
+
 function decodeXmlEntities(str) {
   if (!str) return '';
-  return str
-    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
-    .replace(/&amp;/g, '&')
-    .replace(/&lt;/g, '<')
-    .replace(/&gt;/g, '>')
-    .replace(/&quot;/g, '"')
-    .replace(/&#39;|&apos;/g, "'")
-    .replace(/&#(\d+);/g, (_, dec) => String.fromCharCode(Number(dec)))
-    .replace(/&#x([0-9a-fA-F]+);/g, (_, hex) => String.fromCharCode(parseInt(hex, 16)))
-    .trim();
+  let out = String(str).replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1');
+  for (let pass = 0; pass < 2; pass += 1) {
+    const next = out
+      .replace(/&#(\d+);/g, (_, dec) => String.fromCharCode(Number(dec)))
+      .replace(/&#x([0-9a-fA-F]+);/g, (_, hex) => String.fromCharCode(parseInt(hex, 16)))
+      .replace(/&([a-zA-Z]+);/g, (full, name) =>
+        Object.prototype.hasOwnProperty.call(HTML_NAMED_ENTITIES, name)
+          ? HTML_NAMED_ENTITIES[name]
+          : full
+      );
+    if (next === out) break;
+    out = next;
+  }
+  return out.replace(/\u00B4/g, "'").replace(/\u00A0/g, ' ').trim();
 }
 
 function escapeHtml(str) {

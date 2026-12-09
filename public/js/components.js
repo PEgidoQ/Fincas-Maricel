@@ -131,11 +131,12 @@
           const path = window.location.pathname;
           if (!path.includes('/propiedades/')) {
             const folder = window.FincasI18n ? window.FincasI18n.getFolderForLang(lang) : '';
-            const basePath = document.body.dataset.basePath || '';
-            const pageFile = path.split('/').pop() || 'index.html';
-            const cleanFile = pageFile.endsWith('.html') ? pageFile : 'index.html';
-            const targetUrl = folder ? `${basePath}${folder}/${cleanFile}` : `${basePath}${cleanFile}`;
-            if (targetUrl && targetUrl !== cleanFile) {
+            const rawLast = path.replace(/\/+$/, '').split('/').pop() || '';
+            const knownSlugs = new Set(['nosotros', 'venda', 'compre', 'alquile', 'contacto']);
+            const baseName = rawLast.replace(/\.html$/i, '');
+            const slug = knownSlugs.has(baseName) ? baseName : '';
+            const targetUrl = folder ? `/${folder}/${slug}` : `/${slug}`;
+            if (targetUrl && targetUrl !== path) {
               window.location.href = targetUrl;
             }
           }
@@ -279,8 +280,9 @@
         ) {
           return;
         }
-        // Dentro de /cat, /en, /fr, /zh, /ru los enlaces .html se quedan en la carpeta de idioma actual
-        if (isLangFolder && attr === 'href' && val.endsWith('.html')) {
+        // Dentro de /cat, /en, /fr, /zh, /ru los enlaces de página se quedan en la carpeta de idioma actual
+        const langPages = new Set(['./', 'index.html', 'nosotros', 'venda', 'compre', 'alquile', 'contacto']);
+        if (isLangFolder && attr === 'href' && (val.endsWith('.html') || langPages.has(val))) {
           return;
         }
         el.setAttribute(attr, `${basePath}${val}`);

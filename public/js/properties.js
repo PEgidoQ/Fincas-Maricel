@@ -250,12 +250,14 @@
     const { types, zones } = window.PropertiesStore.getFacets(operation);
     let viewMode = 'list'; // Vista horizontal por defecto (1:1 con referencia)
 
+    const priceStep = operation === 'alquiler' ? 100 : 10000;
+
     // Inyectar barra de búsqueda por ubicación o referencia y filtros
     const filtersEl = document.createElement('div');
     filtersEl.className = 'catalog-filters';
     filtersEl.innerHTML = `
       <form class="catalog-filters__form" id="catalog-filters-form" autocomplete="off">
-        <div class="catalog-filters__row catalog-filters__row--5">
+        <div class="catalog-filters__row">
           <div class="catalog-filters__group">
             <label for="filter-ref" data-i18n="filter_loc_ref">${escapeHtml(tr('filter_loc_ref', 'Ubicación o referencia'))}</label>
             <input type="search" id="filter-ref" data-i18n-placeholder="filter_loc_ref_ph" placeholder="${escapeHtml(tr('filter_loc_ref_ph', 'Ej. Sitges, Vinyet, ATC2553-3...'))}" />
@@ -289,8 +291,13 @@
           </div>
 
           <div class="catalog-filters__group">
+            <label for="filter-min-price" data-i18n="filter_min_price">${escapeHtml(tr('filter_min_price', 'Precio mín. (€)'))}</label>
+            <input type="number" id="filter-min-price" min="0" step="${priceStep}" data-i18n-placeholder="filter_no_min" placeholder="${escapeHtml(tr('filter_no_min', 'Sin mínimo'))}" />
+          </div>
+
+          <div class="catalog-filters__group">
             <label for="filter-max-price" data-i18n="filter_max_price">${escapeHtml(tr('filter_max_price', 'Precio máx. (€)'))}</label>
-            <input type="number" id="filter-max-price" min="0" step="10000" data-i18n-placeholder="filter_no_limit" placeholder="${escapeHtml(tr('filter_no_limit', 'Sin límite'))}" />
+            <input type="number" id="filter-max-price" min="0" step="${priceStep}" data-i18n-placeholder="filter_no_limit" placeholder="${escapeHtml(tr('filter_no_limit', 'Sin límite'))}" />
           </div>
         </div>
 
@@ -349,6 +356,7 @@
     const typeSelect = filtersEl.querySelector('#filter-type');
     const zoneSelect = filtersEl.querySelector('#filter-zone');
     const bedSelect = filtersEl.querySelector('#filter-bedrooms');
+    const minPriceInput = filtersEl.querySelector('#filter-min-price');
     const maxPriceInput = filtersEl.querySelector('#filter-max-price');
     const checkInputs = filtersEl.querySelectorAll('[data-feat]');
     const resetBtn = filtersEl.querySelector('#catalog-reset');
@@ -374,6 +382,7 @@
         type: typeSelect.value,
         zone: zoneSelect.value,
         minBedrooms: Number(bedSelect.value || 0),
+        minPrice: Number(minPriceInput.value || 0),
         maxPrice: Number(maxPriceInput.value || 0),
         features,
         sort: sortSelect.value,
@@ -404,7 +413,7 @@
       });
     });
 
-    [refInput, maxPriceInput].forEach((el) => el.addEventListener('input', applyFilters));
+    [refInput, minPriceInput, maxPriceInput].forEach((el) => el.addEventListener('input', applyFilters));
     [typeSelect, zoneSelect, bedSelect, sortSelect].forEach((el) =>
       el.addEventListener('change', applyFilters)
     );
@@ -415,6 +424,7 @@
       typeSelect.value = '';
       zoneSelect.value = '';
       bedSelect.value = '0';
+      minPriceInput.value = '';
       maxPriceInput.value = '';
       sortSelect.value = 'newest';
       checkInputs.forEach((cb) => {

@@ -10,6 +10,46 @@
   let cache = null;
   let loadPromise = null;
 
+  const NAMED_ENTITIES = {
+    amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ',
+    acute: "'", rsquo: "'", lsquo: "'",
+    Aacute: 'Á', aacute: 'á', Eacute: 'É', eacute: 'é', Iacute: 'Í', iacute: 'í',
+    Oacute: 'Ó', oacute: 'ó', Uacute: 'Ú', uacute: 'ú',
+    Agrave: 'À', agrave: 'à', Egrave: 'È', egrave: 'è', Igrave: 'Ì', igrave: 'ì',
+    Ograve: 'Ò', ograve: 'ò', Ugrave: 'Ù', ugrave: 'ù',
+    Auml: 'Ä', auml: 'ä', Euml: 'Ë', euml: 'ë', Iuml: 'Ï', iuml: 'ï',
+    Ouml: 'Ö', ouml: 'ö', Uuml: 'Ü', uuml: 'ü',
+    Ccedil: 'Ç', ccedil: 'ç', Ntilde: 'Ñ', ntilde: 'ñ',
+  };
+
+  function cleanText(value) {
+    if (!value) return '';
+    let out = String(value);
+    for (let i = 0; i < 2; i += 1) {
+      const next = out
+        .replace(/&#(\d+);/g, (_, d) => String.fromCharCode(Number(d)))
+        .replace(/&#x([0-9a-fA-F]+);/g, (_, h) => String.fromCharCode(parseInt(h, 16)))
+        .replace(/&([a-zA-Z]+);/g, (full, name) =>
+          Object.prototype.hasOwnProperty.call(NAMED_ENTITIES, name) ? NAMED_ENTITIES[name] : full
+        );
+      if (next === out) break;
+      out = next;
+    }
+    return out.replace(/\u00B4/g, "'").replace(/\u00A0/g, ' ').replace(/\s+/g, ' ').trim();
+  }
+
+  function sanitizeProperty(p) {
+    if (!p || typeof p !== 'object') return p;
+    if (p.location) {
+      if (p.location.zone) p.location.zone = cleanText(p.location.zone);
+      if (p.location.city) p.location.city = cleanText(p.location.city);
+      if (p.location.address) p.location.address = cleanText(p.location.address);
+    }
+    if (p.type) p.type = cleanText(p.type);
+    if (p.title) p.title = cleanText(p.title);
+    return p;
+  }
+
   function normalizeText(value) {
     return String(value || '')
       .normalize('NFD')
@@ -22,7 +62,7 @@
     if (cache && !forceRefresh) return cache;
     if (loadPromise && !forceRefresh) return loadPromise;
 
-    loadPromise = fetch(`${getDataUrl()}?v=${Date.now()}`)
+    loadPromise = fetch(`${getDataUrl()}?v=${Date.now()}`, { cache: 'no-store' })
       .then((res) => {
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         return res.json();
@@ -32,7 +72,7 @@
           lastSync: data.lastSync || null,
           total: data.total || 0,
           counts: data.counts || { venta: 0, alquiler: 0, featured: 0 },
-          properties: Array.isArray(data.properties) ? data.properties : [],
+          properties: Array.isArray(data.properties) ? data.properties.map(sanitizeProperty) : [],
         };
         return cache;
       })
@@ -110,6 +150,7 @@
       type = '',
       zone = '',
       minBedrooms = 0,
+      minPrice = 0,
       maxPrice = 0,
       features = {},
       sort = 'newest',
@@ -149,6 +190,7 @@
       }
 
       if (minBedrooms > 0 && (p.bedrooms || 0) < minBedrooms) return false;
+      if (minPrice > 0 && (!p.price || p.price < minPrice)) return false;
       if (maxPrice > 0 && p.price > 0 && p.price > maxPrice) return false;
 
       for (const [featKey, required] of Object.entries(features || {})) {
@@ -195,10 +237,10 @@
   async function loadFeatured() {
     if (featuredCache) return featuredCache;
     try {
-      const res = await fetch(getFeaturedUrl());
+      const res = await fetch(`${getFeaturedUrl()}?v=${Date.now()}`, { cache: 'no-store' });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data = await res.json();
-      featuredCache = Array.isArray(data.properties) ? data.properties : [];
+      featuredCache = Array.isArray(data.properties) ? data.properties.map(sanitizeProperty) : [];
       return featuredCache;
     } catch {
       await load();

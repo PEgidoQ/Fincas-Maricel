@@ -13,14 +13,11 @@
  *     - Borra fichas HTML de inmuebles que ya no estén en el XML
  *     - Actualiza sitemap.xml
  *
- * Ejemplo de Cron Job en cPanel / Plesk (cada 5 minutos):
- *   */5 * * * * /usr/local/bin/php /home/TU_USUARIO/public_html/sync-inmoweb.php >/dev/null 2>&1
- *
- * Ejemplo cada 10 minutos:
- *   */10 * * * * /usr/local/bin/php /home/TU_USUARIO/public_html/sync-inmoweb.php >/dev/null 2>&1
+ * Ejemplo de Cron Job en Dinahosting / cPanel (cada 15 minutos):
+ *   php /home/fincasmaricel/www/sync-inmoweb.php
  *
  * Ejecución manual por navegador (opcional):
- *   https://www.fincasmaricel.com/sync-inmoweb.php?token=CAMBIA_ESTE_TOKEN&force=1
+ *   https://www.fincasmaricel.com/sync-inmoweb.php?token=FM_SYNC_2026_CAMBIAR&force=1
  */
 
 @set_time_limit(180);
@@ -75,6 +72,24 @@ function fm_esc($str) {
     return htmlspecialchars((string) $str, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
 }
 
+function fm_clean_text($str, $preserveNewlines = false) {
+    $text = (string) $str;
+    // Decodificar entidades HTML dobles o simples (ej. &Ccedil;, &Aacute;, &Oacute;, &acute;)
+    for ($i = 0; $i < 2; $i++) {
+        $decoded = html_entity_decode($text, ENT_QUOTES | ENT_HTML5, 'UTF-8');
+        if ($decoded === $text) break;
+        $text = $decoded;
+    }
+    // Inmoweb usa &acute; (´) como apóstrofe en catalán (ej. CA L´ANTONIET, PLANS D´AIGUADOLÇ)
+    $text = str_replace(["\xC2\xB4", "\xC2\xA0"], ["'", ' '], $text);
+    if ($preserveNewlines) {
+        $text = preg_replace('/[ \t]+/', ' ', $text);
+    } else {
+        $text = preg_replace('/\s+/', ' ', $text);
+    }
+    return trim($text);
+}
+
 function fm_slugify($str) {
     $str = (string) $str;
     if (function_exists('iconv')) {
@@ -114,6 +129,7 @@ function fm_fetch_xml($url) {
         curl_setopt_array($ch, [
             CURLOPT_RETURNTRANSFER => true,
             CURLOPT_FOLLOWLOCATION => true,
+            CURLOPT_ENCODING       => '',
             CURLOPT_TIMEOUT        => 35,
             CURLOPT_CONNECTTIMEOUT => 15,
             CURLOPT_USERAGENT      => 'FincasMaricel-InmowebSync-PHP/1.0',
@@ -535,6 +551,11 @@ try {
     $oldHash  = is_file($hashFile) ? trim((string) file_get_contents($hashFile)) : '';
 
     if (!$force && $oldHash !== '' && hash_equals($oldHash, $newHash) && is_file($dataDir . '/properties.json')) {
+        fm_write_atomic($dataDir . '/sync-status.json', json_encode([
+            'lastRun' => gmdate('c'),
+            'status'  => 'unchanged',
+            'message' => 'Sin cambios en el XML de Inmoweb.',
+        ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES));
         fm_log('Sin cambios en el XML de Inmoweb. Omitiendo escritura.');
         flock($lockHandle, LOCK_UN);
         fclose($lockHandle);
@@ -553,11 +574,11 @@ try {
         $id = trim((string) $p['id']) ?: $reference;
         if ($id === '') continue;
 
-        $updatedAt = trim((string) $p->fecha_modificacion);
-        $operation = trim((string) $p->operacion) ?: 'Venta';
+        $updatedAt = fm_clean_text($p->fecha_modificacion);
+        $operation = fm_clean_text($p->operacion) ?: 'Venta';
         $opLower   = mb_strtolower($operation);
         $opKey     = (strpos($opLower, 'alquil') !== false || strpos($opLower, 'rent') !== false || strpos($opLower, 'traspaso') !== false) ? 'alquiler' : 'venta';
-        $type      = trim((string) $p->familia) ?: 'Inmueble';
+        $type      = fm_clean_text($p->familia) ?: 'Inmueble';
 
         $price     = fm_num($p->precio);
         $bedrooms  = (int) round(fm_num($p->dormitorios));
@@ -567,11 +588,11 @@ try {
         $usefulArea = (int) round(fm_num($p->superficies->habitable ?? 0));
         $lotSize    = (int) round(fm_num($p->superficies->parcela ?? 0));
 
-        $zone       = trim((string) ($p->localizacion->zona ?? ''));
-        $city       = trim((string) ($p->localizacion->poblacion ?? ''));
-        $postalCode = trim((string) ($p->localizacion->cp ?? ''));
-        $province   = trim((string) ($p->localizacion->provincia ?? ''));
-        $country    = trim((string) ($p->localizacion->pais ?? ''));
+        $zone       = fm_clean_text($p->localizacion->zona ?? '');
+        $city       = fm_clean_text($p->localizacion->poblacion ?? '');
+        $postalCode = fm_clean_text($p->localizacion->cp ?? '');
+        $province   = fm_clean_text($p->localizacion->provincia ?? '');
+        $country    = fm_clean_text($p->localizacion->pais ?? '');
         $address    = implode(', ', array_filter([$zone, $city, $postalCode, $province, $country]));
 
         $translations = [];
@@ -579,8 +600,8 @@ try {
             foreach ($p->descripciones->descripcion as $d) {
                 $lang = strtolower(trim((string) $d['idioma'] ?: 'es'));
                 $translations[$lang] = [
-                    'title'       => trim((string) $d->titulo),
-                    'description' => trim((string) $d->descripcion),
+                    'title'       => fm_clean_text($d->titulo),
+                    'description' => fm_clean_text($d->descripcion, true),
                 ];
             }
         }
@@ -669,9 +690,9 @@ try {
         return fm_parse_es_date($b['updatedAt']) <=> fm_parse_es_date($a['updatedAt']);
     });
 
-    $ventaList    = array_values(array_filter($properties, fn($x) => $x['operationKey'] === 'venta'));
-    $alquilerList = array_values(array_filter($properties, fn($x) => $x['operationKey'] === 'alquiler'));
-    $featuredList = array_values(array_filter($properties, fn($x) => $x['featured']));
+    $ventaList    = array_values(array_filter($properties, function ($x) { return $x['operationKey'] === 'venta'; }));
+    $alquilerList = array_values(array_filter($properties, function ($x) { return $x['operationKey'] === 'alquiler'; }));
+    $featuredList = array_values(array_filter($properties, function ($x) { return !empty($x['featured']); }));
 
     $payload = [
         'lastSync'   => gmdate('c'),
@@ -758,8 +779,21 @@ try {
     fm_write_atomic($publicDir . '/sitemap.xml', $sitemap);
 
     fm_write_atomic($hashFile, $newHash);
+    fm_write_atomic($dataDir . '/sync-status.json', json_encode([
+        'lastRun'  => gmdate('c'),
+        'status'   => 'ok',
+        'total'    => $payload['total'],
+        'venta'    => $payload['counts']['venta'],
+        'alquiler' => $payload['counts']['alquiler'],
+        'deleted'  => $deleted,
+    ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES));
     fm_log("Sync completado: {$payload['total']} propiedades ({$payload['counts']['venta']} venta, {$payload['counts']['alquiler']} alquiler), {$deleted} páginas eliminadas.");
 } catch (Throwable $e) {
+    @fm_write_atomic($dataDir . '/sync-status.json', json_encode([
+        'lastRun' => gmdate('c'),
+        'status'  => 'error',
+        'message' => $e->getMessage(),
+    ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES));
     fm_log('ERROR: ' . $e->getMessage());
     if (!$isCli) http_response_code(500);
 } finally {
