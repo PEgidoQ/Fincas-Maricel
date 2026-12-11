@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-10T11:29:35.188Z",
+  "lastSync": "2026-12-11T04:41:54.866Z",
   "source": "inmoweb-xml",
   "total": 151,
   "counts": {
@@ -13,7 +13,7 @@
       "reference": "CHA1882N",
       "slug": "cha1882n-exclusivo-chalet-cerca-de-la-playa-en-terramar",
       "url": "propiedades/cha1882n-exclusivo-chalet-cerca-de-la-playa-en-terramar.html",
-      "updatedAt": "04/12/2026 12:39",
+      "updatedAt": "10/12/2026 17:53",
       "operation": "Venta",
       "operationKey": "venta",
       "type": "Casa / Chalet",
@@ -548,7 +548,7 @@
       "reference": "DUP2553-2",
       "slug": "dup2553-2-exclusivo-duplex-con-grandes-terrazas-y-vistas-pan",
       "url": "propiedades/dup2553-2-exclusivo-duplex-con-grandes-terrazas-y-vistas-pan.html",
-      "updatedAt": "09/12/2026 11:01",
+      "updatedAt": "10/12/2026 13:20",
       "operation": "Venta",
       "operationKey": "venta",
       "type": "Dúplex",
@@ -564,7 +564,7 @@
       "priceFormatted": "745.000 €",
       "bedrooms": 5,
       "bathrooms": 2,
-      "area": 214,
+      "area": 225,
       "usefulArea": 192,
       "lotSize": 0,
       "yearBuilt": "1989",
@@ -6348,7 +6348,7 @@
       "reference": "PIS2486",
       "slug": "pis2486-piso-en-zona-del-vinyet-sitges",
       "url": "propiedades/pis2486-piso-en-zona-del-vinyet-sitges.html",
-      "updatedAt": "25/11/2026 17:40",
+      "updatedAt": "10/12/2026 11:51",
       "operation": "Venta",
       "operationKey": "venta",
       "type": "Piso",
@@ -6357,7 +6357,7 @@
       "translations": {
         "cat": {
           "title": "PIS A ZONA DEL VINYET - SITGES",
-          "description": "Lluminós pis a tercera planta, situat en finca sense ascensor, ideal per als que busquen tranquil·litat i una excel·lent orientació.\r\nL´habitatge compta amb 3 habitacions amb armaris encastats, oferint un òptim espai d´emmagatzematge. Disposa de 2 banys complets, la qual cosa aporta més comoditat i funcionalitat per al dia a dia.\r\nLa cuina americana, moderna i totalment equipada, s'integra en un saló-menjador acollidor. Des d´aquí s´accedeix a un agradable balcó a través d´un gran finestral, que inunda l´estada de llum natural i ofereix vistes clares. A més, l'habitatge disposa d'una terrassa posterior, perfecta com a espai addicional de desfogar-se.\r\nL´orientació sud garanteix sol durant gran part del dia, creant un ambient càlid i confortable. Els terres aporten continuïtat i estil a tot el conjunt.\r\nInclou plaça de pàrquing numerada, exterior i sota sostre a la mateixa finca, un valor afegit molt pràctic.\r\n\r\nUna excel·lent oportunitat tant com a primer habitatge com a inversió.[IW]"
+          "description": "Lluminós pis a tercera planta, situat en finca sense ascensor, ideal per als que busquen tranquil·litat i una excel·lent orientació.\r\nL'habitatge compta amb 3 habitacions amb armaris encastats, oferint un òptim espai d'emmagatzematge. Disposa de 2 banys complets, la qual cosa aporta més comoditat i funcionalitat per al dia a dia.\r\nLa cuina americana, moderna i totalment equipada, s'integra en un saló-menjador acollidor. Des d'aquí s'accedeix a un agradable balcó a través d'un gran finestral, que inunda l'estada de llum natural i ofereix vistes clares. A més, l'habitatge disposa d'una terrassa posterior, perfecta com a espai addicional de desfogar-se.\r\nL'orientació sud garanteix sol durant gran part del dia, creant un ambient càlid i confortable. Els terres aporten continuïtat i estil a tot el conjunt.\r\nInclou plaça de pàrquing numerada, exterior i sota sostre a la mateixa finca, un valor afegit molt pràctic.\r\n\r\nUna excel·lent oportunitat tant com a primer habitatge com a inversió.[IW]"
         },
         "gb": {
           "title": "APARTMENT IN VINYET AREA - SITGES",
@@ -6372,8 +6372,8 @@
           "description": "Appartement lumineux au troisième étage d'un immeuble sans ascenseur, idéal pour ceux qui recherchent la tranquillité et une excellente orientation.\r\nL'appartement comprend trois chambres avec placards intégrés offrant un espace de rangement généreux. Il dispose de deux salles de bains complètes, pour un confort et une fonctionnalité optimaux au quotidien.\r\nLa cuisine américaine moderne et entièrement équipée s'ouvre harmonieusement sur un séjour/salle à manger convivial. De là, une grande fenêtre donne sur un agréable balcon, baignant l'espace de lumière naturelle et offrant une vue dégagée. L'appartement bénéficie également d'une terrasse à l'arrière, parfaite comme espace de vie extérieur supplémentaire.\r\nL'orientation plein sud garantit un ensoleillement optimal tout au long de la journée, créant une atmosphère chaleureuse et confortable. Le revêtement de sol apporte harmonie et style à l'ensemble de l'appartement.\r\nUn emplacement de parking couvert et numéroté dans le même immeuble est inclus, un atout non négligeable.\r\n\r\nUne excellente opportunité, que ce soit pour un premier achat ou un investissement.[IW]"
         }
       },
-      "price": 625000,
-      "priceFormatted": "625.000 €",
+      "price": 610000,
+      "priceFormatted": "610.000 €",
       "bedrooms": 3,
       "bathrooms": 2,
       "area": 74,
@@ -6382,12 +6382,12 @@
       "yearBuilt": "1975",
       "yearRemodeled": "",
       "location": {
-        "zone": "TERRAMAR - VINYET",
+        "zone": "TERRAMAR -  VINYET",
         "city": "Sitges",
         "postalCode": "08870",
         "province": "Barcelona",
         "country": "ES",
-        "address": "TERRAMAR - VINYET, Sitges, 08870, Barcelona, ES"
+        "address": "TERRAMAR -  VINYET, Sitges, 08870, Barcelona, ES"
       },
       "features": {
         "parking": false,
