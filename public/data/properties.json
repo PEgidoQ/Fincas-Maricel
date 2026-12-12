@@ -1,9 +1,9 @@
 {
-  "lastSync": "2026-12-11T21:48:20.953Z",
+  "lastSync": "2026-12-12T11:45:39.230Z",
   "source": "inmoweb-xml",
-  "total": 151,
+  "total": 150,
   "counts": {
-    "venta": 137,
+    "venta": 136,
     "alquiler": 14,
     "featured": 36
   },
@@ -6667,97 +6667,6 @@
         "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1721695/image/65f68be7-a43d-4b15-ab5c-0c04cb5391f8.jpg"
       ],
       "image": "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1721695/image/0d093356-0571-4796-9b67-3871afdfa1bf.jpg"
-    },
-    {
-      "id": "1715652",
-      "reference": "PIS2474",
-      "slug": "pis2474-luminoso-piso-en-el-centro-de-sitges",
-      "url": "propiedades/pis2474-luminoso-piso-en-el-centro-de-sitges.html",
-      "updatedAt": "24/11/2026 10:45",
-      "operation": "Venta",
-      "operationKey": "venta",
-      "type": "Piso",
-      "title": "LUMINOSO PISO EN EL CENTRO DE SITGES.",
-      "description": "Luminoso piso en el centro de Sitges con terraza y chimenea\r\nSe ofrece este acogedor piso en primera planta, ubicado en pleno centro de Sitges, a escasos minutos de la playa, la estación de tren y todos los servicios.\r\nLa vivienda destaca por su gran luminosidad y su excelente distribución. Cuenta con un amplio salón-comedor con chimenea, grandes ventanales y acceso directo a una agradable terraza con pérgola retráctil, ideal para disfrutar durante todo el año.\r\nDispone de cocina americana, tres habitaciones con armarios empotrados y dos baños completos. Los suelos de parquet aportan calidez a todas las estancias, y la vivienda está equipada con aire acondicionado por conductos para garantizar el máximo confort.\r\nUna oportunidad perfecta tanto como residencia habitual como segunda vivienda en una de las zonas más demandadas de Sitges.\r\n\r\nCláusula de Transparencia y Desglose de Gastos (Ley 10/2025)\r\nEn cumplimiento de la Ley 10/2025, de 28 de diciembre, y demás normativa vigente, se informa de que el precio indicado no incluye los gastos e impuestos derivados de la adquisición:\r\nITP: Según los tipos vigentes en Cataluña: 10% hasta 600.000 €, 11% de 600.001 € a 900.000 €, 12% de 900.001 € a 1.500.000 € y 13% para importes superiores. Podrán aplicarse tipos reducidos del 5% o 7% según las circunstancias del comprador. Se calculará sobre el mayor valor entre el valor de referencia y el precio de venta.\r\nNotaría: Según el arancel oficial del Real Decreto 1426/1989.\r\nRegistro de la Propiedad: Según el arancel oficial del Real Decreto 1427/1989.\r\nGestoría: Aproximadamente 350 € + IVA.\r\nHonorarios de la agencia vendedora: Incluidos en el precio de venta (PVP).\r\nLa vivienda se vende sin muebles.\r\nPropiedad, gran tenedor: ___\r\nAICAT: 13.671\r\nAPI: 4.120[IW]",
-      "translations": {
-        "cat": {
-          "title": "LLUMINÓS PIS AL CENTRE DE SITGES.",
-          "description": "Lluminós pis al centre de Sitges amb terrassa i xemeneia\r\nS'ofereix aquest acollidor pis a primera planta, ubicat al centre de Sitges, a escassos minuts de la platja, l'estació de tren i tots els serveis.\r\nL'habitatge destaca per la gran lluminositat i l'excel·lent distribució. Compte amb un ampli saló-menjador amb llar de foc, grans finestrals i accés directe a una agradable terrassa amb pèrgola retràctil, ideal per gaudir durant tot l'any.\r\nDisposa de cuina americana, tres habitacions amb armaris de paret i dos banys complets. Els terres de parquet aporten calidesa a totes les estances, i lhabitatge està equipat amb aire condicionat per conductes per garantir el màxim confort.\r\nUna oportunitat perfecta tant com a residència habitual com a segon habitatge en una de les zones més demandades de Sitges.[IW]"
-        },
-        "gb": {
-          "title": "BRIGHT APARTMENT IN THE CENTER OF SITGES.",
-          "description": "Bright apartment in the heart of Sitges with terrace and fireplace\r\nThis welcoming first-floor apartment is located in the very center of Sitges, just minutes from the beach, the train station, and all amenities.\r\nThe property boasts abundant natural light and an excellent layout. It features a spacious living-dining room with a fireplace, large windows, and direct access to a pleasant terrace with a retractable pergola, ideal for year-round enjoyment.\r\nIt also includes an open-plan kitchen, three bedrooms with built-in wardrobes, and two full bathrooms. Parquet floors add warmth to all the rooms, and the apartment is equipped with ducted air conditioning to ensure maximum comfort.\r\nA perfect opportunity as either a primary residence or a second home in one of Sitges' most sought-after areas.[IW]"
-        },
-        "es": {
-          "title": "LUMINOSO PISO EN EL CENTRO DE SITGES.",
-          "description": "Luminoso piso en el centro de Sitges con terraza y chimenea\r\nSe ofrece este acogedor piso en primera planta, ubicado en pleno centro de Sitges, a escasos minutos de la playa, la estación de tren y todos los servicios.\r\nLa vivienda destaca por su gran luminosidad y su excelente distribución. Cuenta con un amplio salón-comedor con chimenea, grandes ventanales y acceso directo a una agradable terraza con pérgola retráctil, ideal para disfrutar durante todo el año.\r\nDispone de cocina americana, tres habitaciones con armarios empotrados y dos baños completos. Los suelos de parquet aportan calidez a todas las estancias, y la vivienda está equipada con aire acondicionado por conductos para garantizar el máximo confort.\r\nUna oportunidad perfecta tanto como residencia habitual como segunda vivienda en una de las zonas más demandadas de Sitges.\r\n\r\nCláusula de Transparencia y Desglose de Gastos (Ley 10/2025)\r\nEn cumplimiento de la Ley 10/2025, de 28 de diciembre, y demás normativa vigente, se informa de que el precio indicado no incluye los gastos e impuestos derivados de la adquisición:\r\nITP: Según los tipos vigentes en Cataluña: 10% hasta 600.000 €, 11% de 600.001 € a 900.000 €, 12% de 900.001 € a 1.500.000 € y 13% para importes superiores. Podrán aplicarse tipos reducidos del 5% o 7% según las circunstancias del comprador. Se calculará sobre el mayor valor entre el valor de referencia y el precio de venta.\r\nNotaría: Según el arancel oficial del Real Decreto 1426/1989.\r\nRegistro de la Propiedad: Según el arancel oficial del Real Decreto 1427/1989.\r\nGestoría: Aproximadamente 350 € + IVA.\r\nHonorarios de la agencia vendedora: Incluidos en el precio de venta (PVP).\r\nLa vivienda se vende sin muebles.\r\nPropiedad, gran tenedor: ___\r\nAICAT: 13.671\r\nAPI: 4.120[IW]"
-        },
-        "fr": {
-          "title": "APPARTEMENT LUMINEUX AU CENTRE DE SITGES.",
-          "description": "Appartement lumineux au cœur de Sitges avec terrasse et cheminée\r\nCe charmant appartement au premier étage est situé en plein centre de Sitges, à quelques minutes de la plage, de la gare et de toutes les commodités.\r\nBénéficiant d'une abondante lumière naturelle et d'une excellente distribution, il comprend un spacieux séjour/salle à manger avec cheminée, de grandes fenêtres et un accès direct à une agréable terrasse avec pergola rétractable, idéale pour profiter du plein air toute l'année.\r\nIl comprend également une cuisine ouverte, trois chambres avec placards intégrés et deux salles de bains complètes. Le parquet apporte une touche chaleureuse à toutes les pièces, et l'appartement est équipé d'une climatisation réversible pour un confort optimal.\r\nUne opportunité parfaite comme résidence principale ou secondaire dans l'un des quartiers les plus prisés de Sitges.[IW]"
-        }
-      },
-      "price": 745000,
-      "priceFormatted": "745.000 €",
-      "bedrooms": 3,
-      "bathrooms": 2,
-      "area": 120,
-      "usefulArea": 93,
-      "lotSize": 0,
-      "yearBuilt": "1900",
-      "yearRemodeled": "",
-      "location": {
-        "zone": "CENTRO",
-        "city": "Sitges",
-        "postalCode": "08870",
-        "province": "Barcelona",
-        "country": "ES",
-        "address": "CENTRO, Sitges, 08870, Barcelona, ES"
-      },
-      "features": {
-        "parking": false,
-        "ascensor": false,
-        "piscina": false,
-        "balcon": false,
-        "terraza": false,
-        "vistasAlMar": false
-      },
-      "tags": [],
-      "featured": false,
-      "images": [
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1715652/image/img_3852.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1715652/image/img_3863.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1715652/image/plane_e0275d56-21fd-11f1-8a84-0a58a9feac02.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1715652/image/img_3868.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1715652/image/img_3912.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1715652/image/img_3861.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1715652/image/img_3916.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1715652/image/img_3917.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1715652/image/img_3867.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1715652/image/img_3910.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1715652/image/img_3906.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1715652/image/img_4958.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1715652/image/img_4962.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1715652/image/plane_dfb6e972-21fd-11f1-8a84-0a58a9feac02.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1715652/image/img_3857.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1715652/image/img_3860.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1715652/image/img_3875.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1715652/image/img_3876.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1715652/image/img_3878.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1715652/image/img_3881.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1715652/image/img_3882.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1715652/image/img_3884.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1715652/image/img_3886.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1715652/image/img_3887.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1715652/image/img_3890.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1715652/image/img_3889.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1715652/image/img_3892.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1715652/image/img_3894.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1715652/image/img_4952.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1715652/image/img_4956.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1715652/image/img_4964.jpg"
-      ],
-      "image": "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1715652/image/img_3852.jpg"
     },
     {
       "id": "1708168",
