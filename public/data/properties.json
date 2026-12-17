@@ -1,10 +1,10 @@
 {
-  "lastSync": "2026-12-16T22:17:57.657Z",
+  "lastSync": "2026-12-17T02:42:27.390Z",
   "source": "inmoweb-xml",
   "total": 144,
   "counts": {
-    "venta": 130,
-    "alquiler": 14,
+    "venta": 131,
+    "alquiler": 13,
     "featured": 35
   },
   "properties": [
@@ -839,6 +839,65 @@
         "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1796341/image/plano-atc2586-1.jpg"
       ],
       "image": "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1796341/image/ea614704-4d08-4c82-812a-43f670421328.jpg"
+    },
+    {
+      "id": "1795410",
+      "reference": "TRA2584",
+      "slug": "tra2584-trastero-en-venta-sitges-centre",
+      "url": "propiedades/tra2584-trastero-en-venta-sitges-centre.html",
+      "updatedAt": "16/12/2026 16:53",
+      "operation": "Venta",
+      "operationKey": "venta",
+      "type": "Trastero",
+      "title": "TRASTERO EN VENTA - SITGES CENTRE",
+      "description": "Trastero en venta en el centro de Sitges – Calle Antoni Gaudí\r\nExcelente oportunidad para adquirir un práctico trastero situado en pleno centro de Sitges, en la calle Antoni Gaudí.\r\nDispone de 15 m² útiles, ubicado en la planta sótano -1 del edificio, con fácil acceso y cómodo manejo para guardar y organizar todo tipo de enseres, bicicletas, material deportivo o pertenencias personales.\r\nUna solución ideal para ganar espacio de almacenamiento en una ubicación céntrica y muy práctica, tanto para uso propio como para inversión.\r\n\r\n¡No dejes pasar esta oportunidad de disponer de espacio extra en el corazón de Sitges![IW]",
+      "translations": {
+        "cat": {
+          "title": "TRASTER EN VENDA - SITGES CENTRE",
+          "description": "Traster en venda al centre de Sitges – Carrer Antoni Gaudí\r\nExcel·lent oportunitat per adquirir un pràctic traster situat al bell mig de Sitges, al carrer Antoni Gaudí.\r\nDisposa de 15 m² útils, ubicat a la planta soterrani -1 de l'edifici, amb fàcil accés i còmode maneig per guardar i organitzar tota mena d'estris, bicicletes, material esportiu o pertinences personals.\r\nUna solució ideal per guanyar espai demmagatzematge en una ubicació cèntrica i molt pràctica, tant per a ús propi com per a inversió.\r\n\r\nNo deixis passar aquesta oportunitat de disposar d'espai extra al cor de Sitges![IW]"
+        },
+        "gb": {
+          "title": "STORAGE UNIT FOR SALE - SITGES CENTRE",
+          "description": "Storage unit for sale in the center of Sitges – Antoni Gaudí Street\r\nAn excellent opportunity to acquire a practical storage unit located right in the center of Sitges, on Antoni Gaudí Street.\r\nIt offers 15 m² of usable space and is situated on the building's basement level (-1). It provides easy access, making it convenient for storing and organizing all kinds of items, such as bicycles, sports equipment, or personal belongings.\r\nAn ideal solution for gaining extra storage space in a central and highly convenient location—perfect for personal use or as an investment.\r\n\r\nDon’t miss this chance to secure some extra space in the heart of Sitges![IW]"
+        },
+        "es": {
+          "title": "TRASTERO EN VENTA - SITGES CENTRE",
+          "description": "Trastero en venta en el centro de Sitges – Calle Antoni Gaudí\r\nExcelente oportunidad para adquirir un práctico trastero situado en pleno centro de Sitges, en la calle Antoni Gaudí.\r\nDispone de 15 m² útiles, ubicado en la planta sótano -1 del edificio, con fácil acceso y cómodo manejo para guardar y organizar todo tipo de enseres, bicicletas, material deportivo o pertenencias personales.\r\nUna solución ideal para ganar espacio de almacenamiento en una ubicación céntrica y muy práctica, tanto para uso propio como para inversión.\r\n\r\n¡No dejes pasar esta oportunidad de disponer de espacio extra en el corazón de Sitges![IW]"
+        },
+        "fr": {
+          "title": "DÉBARRAS À VENDRE - CENTRE DE SITGES",
+          "description": "Débarras à vendre dans le centre de Sitges – Rue Antoni Gaudí\r\nExcellente opportunité d'acquérir un espace de rangement pratique, situé en plein centre de Sitges, rue Antoni Gaudí.\r\nD'une surface utile de 15 m², il se trouve au sous-sol (-1) de l'immeuble. Il offre un accès facile et une grande commodité pour stocker et organiser toutes sortes d'objets : vélos, matériel de sport ou effets personnels.\r\nUne solution idéale pour gagner de l'espace de stockage dans un emplacement central et très pratique, que ce soit pour un usage personnel ou comme investissement.\r\n\r\nNe manquez pas cette occasion de disposer d'un espace supplémentaire au cœur de Sitges ![IW]"
+        }
+      },
+      "price": 7000,
+      "priceFormatted": "7000 €",
+      "bedrooms": 0,
+      "bathrooms": 0,
+      "area": 15,
+      "usefulArea": 0,
+      "lotSize": 0,
+      "yearBuilt": "",
+      "yearRemodeled": "",
+      "location": {
+        "zone": "Centre",
+        "city": "Sitges",
+        "postalCode": "08870",
+        "province": "Barcelona",
+        "country": "ES",
+        "address": "Centre, Sitges, 08870, Barcelona, ES"
+      },
+      "features": {
+        "parking": false,
+        "ascensor": false,
+        "piscina": false,
+        "balcon": false,
+        "terraza": false,
+        "vistasAlMar": false
+      },
+      "tags": [],
+      "featured": false,
+      "images": [],
+      "image": ""
     },
     {
       "id": "1795402",
@@ -2270,85 +2329,6 @@
         "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1783615/image/plano.jpg"
       ],
       "image": "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1783615/image/_dsc4462_hdr-copia-2.jpg"
-    },
-    {
-      "id": "1782851",
-      "reference": "PIS2560",
-      "slug": "pis2560-piso-en-primera-linea-de-mar-sitges",
-      "url": "propiedades/pis2560-piso-en-primera-linea-de-mar-sitges.html",
-      "updatedAt": "14/12/2026 10:46",
-      "operation": "Alquiler",
-      "operationKey": "alquiler",
-      "type": "Piso",
-      "title": "PISO EN PRIMERA LÍNEA DE MAR - SITGES",
-      "description": "ALQUILER TEMPORAL HASTA JULIO DE 2027\r\n\r\nExclusivo piso en primera línea de mar en Parc de Mar, Terramar\r\nDisponible en alquiler temporal, este fantástico piso se encuentra en primera línea de mar, en la prestigiosa zona de Terramar, dentro del exclusivo complejo residencial Parc de Mar.\r\nLa vivienda ofrece amplios y luminosos espacios y disfruta de preciosas vistas al mar desde la terraza principal.\r\nSe distribuye en un amplio salón-comedor con salida directa a la terraza, cocina independiente con zona de lavandería, 4 dormitorios dobles con armarios empotrados y 3 baños completos. La vivienda cuenta además con una segunda terraza, suelos de mármol y una excelente distribución.\r\nEl complejo Parc de Mar dispone de servicio de vigilancia 24 horas, amplias zonas ajardinadas y piscinas comunitarias, ofreciendo un entorno residencial tranquilo y exclusivo frente al mar.\r\nLa propiedad incluye dos plazas de parking en el precio.\r\nUna vivienda excepcional para disfrutar de una estancia temporal en una de las zonas más exclusivas de Sitges, junto al mar y a pocos minutos del centro.[IW]",
-      "translations": {
-        "cat": {
-          "title": "PIS A PRIMERA LÍNIA DE MAR - SITGES",
-          "description": "LLOGUER TEMPORAL FINS JULIOL DE 2027\r\n\r\nExclusiu pis a primera línia de mar a Parc de Mar, Terramar\r\nDisponible en lloguer temporal, aquest fantàstic pis es troba a primera línia de mar, a la prestigiosa zona de Terramar, dins de l'exclusiu complex residencial Parc de Mar.\r\nL'habitatge ofereix amplis i lluminosos espais i gaudeix de precioses vistes al mar des de la terrassa principal.\r\nEs distribueix en un ampli saló-menjador amb sortida directa a la terrassa, cuina independent amb zona de bugaderia, 4 dormitoris dobles amb armaris de paret i 3 banys complets. L'habitatge compta a més amb una segona terrassa, terres de marbre i una excel·lent distribució.\r\nEl complex Parc de Mar disposa de servei de vigilància 24 hores, àmplies zones enjardinades i piscines comunitàries, oferint un entorn residencial tranquil i exclusiu davant del mar.\r\nLa propietat inclou dues places de pàrquing al preu.\r\nUn habitatge excepcional per gaudir d'una estada temporal a una de les zones més exclusives de Sitges, a tocar del mar ia pocs minuts del centre.[IW]"
-        },
-        "gb": {
-          "title": "APARTMENT ON THE FIRST LINE OF THE SEA - SITGES",
-          "description": "TEMPORAL RENTAL UNTIL JULY 2027\r\n\r\nExclusive seafront apartment in Parc de Mar, Terramar\r\nAvailable for temporary rental, this fantastic apartment is situated right on the seafront in the prestigious Terramar area, within the exclusive Parc de Mar residential complex.\r\nThe property offers spacious, light-filled interiors and boasts beautiful sea views from the main terrace.\r\nThe layout includes a spacious living-dining room with direct access to the terrace, a separate kitchen with a laundry area, four double bedrooms with built-in wardrobes, and three full bathrooms. The home also features a second terrace, marble flooring, and an excellent layout.\r\nThe Parc de Mar complex offers 24-hour security, extensive landscaped gardens, and communal swimming pools, providing a peaceful and exclusive residential setting by the sea.\r\nTwo parking spaces are included in the rental price.\r\nAn exceptional home for a temporary stay in one of Sitges' most exclusive areas, right by the sea and just minutes from the town center.[IW]"
-        },
-        "es": {
-          "title": "PISO EN PRIMERA LÍNEA DE MAR - SITGES",
-          "description": "ALQUILER TEMPORAL HASTA JULIO DE 2027\r\n\r\nExclusivo piso en primera línea de mar en Parc de Mar, Terramar\r\nDisponible en alquiler temporal, este fantástico piso se encuentra en primera línea de mar, en la prestigiosa zona de Terramar, dentro del exclusivo complejo residencial Parc de Mar.\r\nLa vivienda ofrece amplios y luminosos espacios y disfruta de preciosas vistas al mar desde la terraza principal.\r\nSe distribuye en un amplio salón-comedor con salida directa a la terraza, cocina independiente con zona de lavandería, 4 dormitorios dobles con armarios empotrados y 3 baños completos. La vivienda cuenta además con una segunda terraza, suelos de mármol y una excelente distribución.\r\nEl complejo Parc de Mar dispone de servicio de vigilancia 24 horas, amplias zonas ajardinadas y piscinas comunitarias, ofreciendo un entorno residencial tranquilo y exclusivo frente al mar.\r\nLa propiedad incluye dos plazas de parking en el precio.\r\nUna vivienda excepcional para disfrutar de una estancia temporal en una de las zonas más exclusivas de Sitges, junto al mar y a pocos minutos del centro.[IW]"
-        },
-        "fr": {
-          "title": "APPARTEMENT EN PREMIÈRE LIGNE DE MER - SITGES",
-          "description": "LOCATION TEMPORAIRE JUSQU'EN JUILLET 2027\r\n\r\nAppartement exclusif en front de mer à Parc de Mar, Terramar\r\nDisponible à la location temporaire, ce superbe appartement est situé en première ligne de mer, dans le quartier prestigieux de Terramar, au sein de la résidence exclusive Parc de Mar.\r\nLe logement offre des espaces vastes et lumineux et bénéficie d'une vue magnifique sur la mer depuis la terrasse principale.\r\nIl se compose d'un grand salon-salle à manger avec accès direct à la terrasse, d'une cuisine indépendante avec espace buanderie, de 4 chambres doubles avec placards intégrés et de 3 salles de bain complètes. L'appartement dispose également d'une seconde terrasse, de sols en marbre et d'une excellente distribution.\r\nLa résidence Parc de Mar propose un service de surveillance 24h/24, de vastes jardins et des piscines communes, offrant un cadre de vie résidentiel calme et exclusif face à la mer.\r\nDeux places de parking sont incluses dans le prix.\r\nUn logement exceptionnel pour profiter d'un séjour temporaire dans l'un des quartiers les plus exclusifs de Sitges, au bord de la mer et à quelques minutes du centre-ville.[IW]"
-        }
-      },
-      "price": 2869,
-      "priceFormatted": "2869 €/mes",
-      "bedrooms": 4,
-      "bathrooms": 2,
-      "area": 160,
-      "usefulArea": 132,
-      "lotSize": 0,
-      "yearBuilt": "1994",
-      "yearRemodeled": "",
-      "location": {
-        "zone": "TERRAMAR -  VINYET",
-        "city": "Sitges",
-        "postalCode": "08870",
-        "province": "Barcelona",
-        "country": "ES",
-        "address": "TERRAMAR -  VINYET, Sitges, 08870, Barcelona, ES"
-      },
-      "features": {
-        "parking": false,
-        "ascensor": true,
-        "piscina": false,
-        "balcon": false,
-        "terraza": false,
-        "vistasAlMar": true
-      },
-      "tags": [],
-      "featured": false,
-      "images": [
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1782851/image/3e3b7c56-352a-44c4-8f22-564e268fdb4e.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1782851/image/2e0209ba-a463-4c36-ac9c-19e86892c322.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1782851/image/1478_11521052073.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1782851/image/7e9d65d0-2c4a-4cf8-b868-e0e6734b9d0e.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1782851/image/fc5d6007-676a-4ed3-bc90-f9ec22a9ff5e.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1782851/image/1169_11521052101.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1782851/image/e742699f-0734-475f-845d-f7e48db44333.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1782851/image/e769e661-7b93-4305-9e0f-e9e0d1acdffd.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1782851/image/e2403f4f-b761-4e94-91ed-e0bc049e5aa7.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1782851/image/ee3e776d-50b1-4b2b-b4cb-15fbd9a14a08.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1782851/image/032d8757-d082-4efd-9d8f-56a4b45dbf67.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1782851/image/41ed4d87-06e5-4e9c-8b83-efdf36a3bf79.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1782851/image/37c0d517-dab1-4a8f-bdce-e244e02781bb.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1782851/image/2a655910-5ac1-4156-a4f7-05d3b22293e7.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1782851/image/1271_11521052174.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1782851/image/1384_11521052156.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1782851/image/60749abb-c9ca-4f3a-9e3e-c2325d403b18.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1782851/image/a4d6a70e-72f2-47ab-9a67-d5cba274b509.jpg",
-        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1782851/image/937091ee-de6f-44a2-a97c-20477e7272cc.jpg"
-      ],
-      "image": "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1782851/image/3e3b7c56-352a-44c4-8f22-564e268fdb4e.jpg"
     },
     {
       "id": "1782331",
