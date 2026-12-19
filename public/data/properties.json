@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-19T20:07:42.658Z",
+  "lastSync": "2026-12-19T23:20:15.522Z",
   "source": "inmoweb-xml",
   "total": 144,
   "counts": {
@@ -845,7 +845,7 @@
       "reference": "TRA2584",
       "slug": "tra2584-trastero-en-venta-sitges-centre",
       "url": "propiedades/tra2584-trastero-en-venta-sitges-centre.html",
-      "updatedAt": "16/12/2026 16:53",
+      "updatedAt": "19/12/2026 13:41",
       "operation": "Venta",
       "operationKey": "venta",
       "type": "Trastero",
@@ -896,8 +896,12 @@
       },
       "tags": [],
       "featured": false,
-      "images": [],
-      "image": ""
+      "images": [
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1795410/image/e40c4bd1-e5a3-41af-8bbe-c74576bfa973.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1795410/image/129497bc-b1d8-45c8-9889-2508a7aa1bd2.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1795410/image/8d4ea4e7-4851-4500-b065-8e271ec80716.jpg"
+      ],
+      "image": "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1795410/image/e40c4bd1-e5a3-41af-8bbe-c74576bfa973.jpg"
     },
     {
       "id": "1795402",
