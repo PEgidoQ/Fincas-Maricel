@@ -1,9 +1,9 @@
 {
-  "lastSync": "2026-12-23T21:27:55.462Z",
+  "lastSync": "2026-12-24T01:47:01.392Z",
   "source": "inmoweb-xml",
-  "total": 145,
+  "total": 146,
   "counts": {
-    "venta": 132,
+    "venta": 133,
     "alquiler": 13,
     "featured": 35
   },
@@ -4796,6 +4796,101 @@
         "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1758107/image/img_4668.jpg"
       ],
       "image": "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1758107/image/img_4601.jpg"
+    },
+    {
+      "id": "1757977",
+      "reference": "CHA2515",
+      "slug": "cha2515-chalet-de-lujo-en-el-vinyet-sitges",
+      "url": "propiedades/cha2515-chalet-de-lujo-en-el-vinyet-sitges.html",
+      "updatedAt": "23/12/2026 17:05",
+      "operation": "Venta",
+      "operationKey": "venta",
+      "type": "Casa / Chalet",
+      "title": "CHALET DE LUJO EN EL VINYET - SITGES",
+      "description": "Exclusiva villa de diseño contemporáneo, ubicada en una de las zonas residenciales más exclusivas y cotizadas de Sitges, esta espectacular vivienda unifamiliar de diseño contemporáneo, construida en 2021, combina arquitectura, confort y privacidad a pocos minutos de la playa y del centro.\r\n\r\nConstruida sobre una parcela de 529 m², la propiedad ofrece una distribución funcional y amplios espacios llenos de luz natural. Dispone de 302 m² útiles distribuidos en dos plantas (156 m² en planta principal y 146 m² en planta superior), además de una magnífica terraza solárium. La vivienda cuenta con 4 habitaciones, 3 baños completos y 1 aseo, ofreciendo una distribución ideal tanto para familias como para quienes buscan amplitud y comodidad.\r\nLa planta principal alberga una elegante zona de día con grandes ventanales de suelo a techo que conectan el interior con el jardín, creando una perfecta continuidad entre ambos espacios. En este nivel también se encuentra un dormitorio, un baño completo y un aseo de cortesía. Los acabados de alta calidad, los suelos de parquet y el diseño de líneas limpias aportan una atmósfera cálida y sofisticada.\r\nLa planta superior está destinada a la zona de descanso, con tres amplios dormitorios y dos baños completos, incluyendo una magnífica suite principal. Todas las estancias son luminosas y están perfectamente orientadas para garantizar el máximo confort. La terraza solárium corona la vivienda, convirtiéndose en un espacio privilegiado para relajarse con total privacidad.\r\nEn el exterior, la vivienda cuenta con un cuidado jardín privado, amplias terrazas y una fantástica piscina privada, ofreciendo un entorno ideal para el descanso, reuniones familiares o momentos de ocio al aire libre.\r\n\r\nCaracterísticas destacadas\r\nExclusiva ubicación en El Vinyet, una de las mejores zonas de Sitges.\r\nVivienda de diseño contemporáneo construida en 2021.\r\nParcela de 529 m².\r\n302 m² útiles distribuidos en dos plantas.\r\n4 habitaciones.\r\n3 baños completos y 1 aseo.\r\nPlanta principal de 156 m².\r\nPlanta superior de 146 m².\r\nAmplia terraza solárium.\r\nElegantes suelos de parquet.\r\nGrandes ventanales que proporcionan abundante luz natural.\r\nJardín privado y piscina.\r\nDiseño moderno con materiales y acabados de primera calidad.\r\n\r\nUna propiedad excepcional para quienes buscan una vivienda de alto nivel, con arquitectura contemporánea, privacidad y una ubicación privilegiada en uno de los enclaves más exclusivos de la costa mediterránea. Una oportunidad única para disfrutar de un estilo de vida exclusivo en Sitges.\r\n\r\nCláusula de Transparencia y Desglose de Gastos (Ley 10/2025)\r\nEn cumplimiento de la Ley 10/2025, de 28 de diciembre, y demás normativa vigente, se informa de que el precio indicado no incluye los gastos e impuestos derivados de la adquisición:\r\nITP: Según los tipos vigentes en Cataluña: 10% hasta 600.000 €, 11% de 600.001 € a 900.000 €, 12% de 900.001 € a 1.500.000 € y 13% para importes superiores. Podrán aplicarse tipos reducidos del 5% o 7% según las circunstancias del comprador. Se calculará sobre el mayor valor entre el valor de referencia y el precio de venta.\r\nNotaría: Según el arancel oficial del Real Decreto 1426/1989.\r\nRegistro de la Propiedad: Según el arancel oficial del Real Decreto 1427/1989.\r\nGestoría: Aproximadamente 350 € + IVA.\r\nHonorarios de la agencia vendedora: Incluidos en el precio de venta (PVP).\r\nLa vivienda se vende sin muebles.\r\nPropiedad, gran tenedor: No.\r\nAICAT: 13.671\r\nAPI: 4.120[IW]",
+      "translations": {
+        "cat": {
+          "title": "XALET DE LUXE AL VINYET - SITGES",
+          "description": "Exclusiva vila de disseny contemporani a El Vinyet, Sitges\r\nUbicat en una de les zones residencials més exclusives i cotitzades de Sitges, aquest espectacular habitatge unifamiliar de disseny contemporani, construït el 2021, combina arquitectura, confort i privadesa a pocs minuts de la platja i del centre.\r\n\r\nConstruïda sobre una parcel·la de 529 m², la propietat ofereix una distribució funcional i amplis espais plens de llum natural. Disposa de 302 m² útils distribuïts en dues plantes (156 m² a planta principal i 146 m² a planta superior), a més d'una magnífica terrassa solàrium. L'habitatge compta amb 4 habitacions, 3 banys complets i 1 lavabo, oferint una distribució ideal tant per a famílies com per als que busquen amplitud i comoditat.\r\nLa planta principal acull una elegant zona de dia amb grans finestrals de terra a sostre que connecten l'interior amb el jardí, creant una perfecta continuïtat entre tots dos espais. En aquest nivell també hi ha un dormitori, un bany complet i un lavabo de cortesia. Els acabats d'alta qualitat, els terres de parquet i el disseny de línies netes aporten una atmosfera càlida i sofisticada.\r\nLa planta superior està destinada a la zona de descans, amb tres dormitoris amplis i dos banys complets, incloent una magnífica suite principal. Totes les estances són lluminoses i estan perfectament orientades per garantir el màxim confort. La terrassa solàrium corona l'habitatge, convertint-se en un espai privilegiat per relaxar-vos amb total privadesa.\r\nA l'exterior, l'habitatge compta amb un cuidat jardí privat, terrasses àmplies i una fantàstica piscina privada, oferint un entorn ideal per al descans, reunions familiars o moments d'oci a l'aire lliure.\r\n\r\nCaracterístiques destacades\r\nExclusiva ubicació al Vinyet, una de les millors zones de Sitges.\r\nHabitatge de disseny contemporani construït el 2021.\r\nParcel·la de 529 m².\r\n302 m² útils distribuïts en dues plantes.\r\n4 habitacions.\r\n3 banys complets i 1 lavabo.\r\nPlanta principal de 156 m².\r\nPlanta superior de 146 m2.\r\nÀmplia terrassa solàrium.\r\nElegants terres de parquet.\r\nGrans finestrals que proporcionen abundant llum natural.\r\nJardí privat i piscina.\r\nDisseny modern amb materials i acabats de primera qualitat.\r\n\r\nUna propietat excepcional per als que busquen un habitatge d'alt nivell, amb arquitectura contemporània, privadesa i una ubicació privilegiada en un dels enclavaments més exclusius de la costa mediterrània. Una oportunitat única per gaudir d'un estil de vida exclusiu a Sitges.[IW]"
+        },
+        "gb": {
+          "title": "LUXURY VILLA IN EL VINYET - SITGES",
+          "description": "Exclusive contemporary villa in El Vinyet, Sitges\r\nSituated in one of Sitges' most exclusive and sought-after residential areas, this spectacular contemporary detached home—built in 2021—combines architecture, comfort, and privacy, all just minutes from the beach and the town center.\r\n\r\nSet on a 529 m² plot, the property offers a functional layout and spacious, light-filled interiors. It features 302 m² of usable living space spread across two floors (156 m² on the main floor and 146 m² on the upper floor), plus a magnificent sun terrace. The home includes 4 bedrooms, 3 full bathrooms, and 1 guest toilet, providing an ideal layout for families or anyone seeking spaciousness and comfort.\r\nThe main floor houses an elegant living area with large floor-to-ceiling windows that connect the interior to the garden, creating a seamless flow between the two spaces. This level also includes a bedroom, a full bathroom, and a guest toilet. High-quality finishes, parquet flooring, and a clean-lined design create a warm, sophisticated atmosphere.\r\nThe upper floor is dedicated to the private quarters, featuring three spacious bedrooms and two full bathrooms, including a magnificent master suite. All rooms are bright and optimally oriented to ensure maximum comfort. A sun terrace crowns the house, offering a prime spot for relaxation in complete privacy.\r\nOutside, the property boasts a well-maintained private garden, spacious terraces, and a fantastic private pool, creating an ideal setting for relaxation, family gatherings, or outdoor leisure.\r\n\r\nKey features\r\nExclusive location in El Vinyet, one of Sitges' best neighborhoods.\r\nContemporary home built in 2021.\r\n529 m² plot.\r\n302 m² of usable living space across two floors.\r\n4 bedrooms.\r\n3 full bathrooms and 1 guest toilet.\r\n156 m² main floor. 146 m² upper floor.\r\nSpacious sun terrace.\r\nElegant parquet flooring.\r\nLarge windows providing abundant natural light.\r\nPrivate garden and swimming pool.\r\nModern design featuring premium materials and finishes.\r\n\r\nAn exceptional property for those seeking a high-end home offering contemporary architecture, privacy, and a prime location in one of the Mediterranean coast's most exclusive areas. A unique opportunity to enjoy an exclusive lifestyle in Sitges.[IW]"
+        },
+        "es": {
+          "title": "CHALET DE LUJO EN EL VINYET - SITGES",
+          "description": "Exclusiva villa de diseño contemporáneo, ubicada en una de las zonas residenciales más exclusivas y cotizadas de Sitges, esta espectacular vivienda unifamiliar de diseño contemporáneo, construida en 2021, combina arquitectura, confort y privacidad a pocos minutos de la playa y del centro.\r\n\r\nConstruida sobre una parcela de 529 m², la propiedad ofrece una distribución funcional y amplios espacios llenos de luz natural. Dispone de 302 m² útiles distribuidos en dos plantas (156 m² en planta principal y 146 m² en planta superior), además de una magnífica terraza solárium. La vivienda cuenta con 4 habitaciones, 3 baños completos y 1 aseo, ofreciendo una distribución ideal tanto para familias como para quienes buscan amplitud y comodidad.\r\nLa planta principal alberga una elegante zona de día con grandes ventanales de suelo a techo que conectan el interior con el jardín, creando una perfecta continuidad entre ambos espacios. En este nivel también se encuentra un dormitorio, un baño completo y un aseo de cortesía. Los acabados de alta calidad, los suelos de parquet y el diseño de líneas limpias aportan una atmósfera cálida y sofisticada.\r\nLa planta superior está destinada a la zona de descanso, con tres amplios dormitorios y dos baños completos, incluyendo una magnífica suite principal. Todas las estancias son luminosas y están perfectamente orientadas para garantizar el máximo confort. La terraza solárium corona la vivienda, convirtiéndose en un espacio privilegiado para relajarse con total privacidad.\r\nEn el exterior, la vivienda cuenta con un cuidado jardín privado, amplias terrazas y una fantástica piscina privada, ofreciendo un entorno ideal para el descanso, reuniones familiares o momentos de ocio al aire libre.\r\n\r\nCaracterísticas destacadas\r\nExclusiva ubicación en El Vinyet, una de las mejores zonas de Sitges.\r\nVivienda de diseño contemporáneo construida en 2021.\r\nParcela de 529 m².\r\n302 m² útiles distribuidos en dos plantas.\r\n4 habitaciones.\r\n3 baños completos y 1 aseo.\r\nPlanta principal de 156 m².\r\nPlanta superior de 146 m².\r\nAmplia terraza solárium.\r\nElegantes suelos de parquet.\r\nGrandes ventanales que proporcionan abundante luz natural.\r\nJardín privado y piscina.\r\nDiseño moderno con materiales y acabados de primera calidad.\r\n\r\nUna propiedad excepcional para quienes buscan una vivienda de alto nivel, con arquitectura contemporánea, privacidad y una ubicación privilegiada en uno de los enclaves más exclusivos de la costa mediterránea. Una oportunidad única para disfrutar de un estilo de vida exclusivo en Sitges.\r\n\r\nCláusula de Transparencia y Desglose de Gastos (Ley 10/2025)\r\nEn cumplimiento de la Ley 10/2025, de 28 de diciembre, y demás normativa vigente, se informa de que el precio indicado no incluye los gastos e impuestos derivados de la adquisición:\r\nITP: Según los tipos vigentes en Cataluña: 10% hasta 600.000 €, 11% de 600.001 € a 900.000 €, 12% de 900.001 € a 1.500.000 € y 13% para importes superiores. Podrán aplicarse tipos reducidos del 5% o 7% según las circunstancias del comprador. Se calculará sobre el mayor valor entre el valor de referencia y el precio de venta.\r\nNotaría: Según el arancel oficial del Real Decreto 1426/1989.\r\nRegistro de la Propiedad: Según el arancel oficial del Real Decreto 1427/1989.\r\nGestoría: Aproximadamente 350 € + IVA.\r\nHonorarios de la agencia vendedora: Incluidos en el precio de venta (PVP).\r\nLa vivienda se vende sin muebles.\r\nPropiedad, gran tenedor: No.\r\nAICAT: 13.671\r\nAPI: 4.120[IW]"
+        },
+        "fr": {
+          "title": "VILLA DE LUXE À EL VINYET - SITGES",
+          "description": "Villa contemporaine exclusive à El Vinyet, Sitges\r\nSituée dans l'un des quartiers résidentiels les plus exclusifs et prisés de Sitges, cette spectaculaire maison individuelle contemporaine — construite en 2021 — allie architecture, confort et intimité, le tout à quelques minutes de la plage et du centre-ville.\r\n\r\nÉrigée sur un terrain de 529 m², la propriété offre un agencement fonctionnel ainsi que des espaces intérieurs spacieux et baignés de lumière. Elle dispose d'une surface habitable de 302 m² répartie sur deux niveaux (156 m² au rez-de-chaussée et 146 m² à l'étage), complétée par une magnifique terrasse-solarium. La maison comprend 4 chambres, 3 salles de bain complètes et des toilettes invités, offrant une configuration idéale pour les familles ou pour quiconque recherche espace et confort.\r\nLe rez-de-chaussée abrite un élégant espace de vie doté de grandes baies vitrées toute hauteur qui relient l'intérieur au jardin, créant une fluidité parfaite entre les deux espaces. Ce niveau comprend également une chambre, une salle de bain complète et des toilettes invités. Des finitions haut de gamme, du parquet et un design aux lignes épurées créent une atmosphère chaleureuse et sophistiquée.\r\nL'étage est consacré à l'espace nuit, avec trois chambres spacieuses et deux salles de bain complètes, dont une magnifique suite parentale. Toutes les pièces sont lumineuses et bénéficient d'une orientation optimale pour garantir un confort maximal. Une terrasse-solarium couronne la maison, offrant un lieu privilégié pour se détendre en toute intimité.\r\nÀ l'extérieur, la propriété bénéficie d'un jardin privé bien entretenu, de vastes terrasses et d'une superbe piscine privée, créant un cadre idéal pour la détente, les réunions de famille ou les loisirs en plein air.\r\n\r\nCaractéristiques principales\r\nEmplacement exclusif à El Vinyet, l'un des meilleurs quartiers de Sitges.\r\nMaison contemporaine construite en 2021.\r\nTerrain de 529 m².\r\nSurface habitable de 302 m² répartie sur deux niveaux.\r\n4 chambres.\r\n3 salles de bain complètes et 1 toilette invités.\r\nRez-de-chaussée de 156 m² ; étage de 146 m².\r\nSpacieuse terrasse-solarium.\r\nÉlégant parquet.\r\nGrandes baies vitrées offrant une abondance de lumière naturelle.\r\nJardin et piscine privés.\r\nDesign moderne avec matériaux et finitions haut de gamme. Une propriété exceptionnelle pour ceux qui recherchent une demeure haut de gamme alliant architecture contemporaine, intimité et emplacement privilégié dans l'un des quartiers les plus exclusifs de la côte méditerranéenne. Une opportunité unique de profiter d'un mode de vie privilégié à Sitges.[IW]"
+        }
+      },
+      "price": 4850000,
+      "priceFormatted": "4.850.000 €",
+      "bedrooms": 4,
+      "bathrooms": 4,
+      "area": 529,
+      "usefulArea": 328,
+      "lotSize": 891,
+      "yearBuilt": "2021",
+      "yearRemodeled": "",
+      "location": {
+        "zone": "Terramar - Vinyet",
+        "city": "Sitges",
+        "postalCode": "08870",
+        "province": "Barcelona",
+        "country": "ES",
+        "address": "Terramar - Vinyet, Sitges, 08870, Barcelona, ES"
+      },
+      "features": {
+        "parking": false,
+        "ascensor": false,
+        "piscina": false,
+        "balcon": false,
+        "terraza": false,
+        "vistasAlMar": false
+      },
+      "tags": [],
+      "featured": false,
+      "images": [
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1757977/image/img-3.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1757977/image/img-13.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1757977/image/doc1-11.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1757977/image/img-46.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1757977/image/doc1-1.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1757977/image/doc1-6.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1757977/image/doc1-9.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1757977/image/doc1-12.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1757977/image/img-5.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1757977/image/doc1-2.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1757977/image/img-41.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1757977/image/img-43.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1757977/image/img-42.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1757977/image/doc1-10.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1757977/image/img-1.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1757977/image/img-47.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1757977/image/img-44.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1757977/image/img-32.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1757977/image/img-35.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1757977/image/doc1-3.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1757977/image/img-36.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1757977/image/img-38.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1757977/image/img-40.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1757977/image/img-12.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1757977/image/doc1-5.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1757977/image/doc1-4.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1757977/image/planos-cha2515-1.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1757977/image/planos-cha2515-2.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1757977/image/planos-cha2515-3.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1757977/image/planos-cha2515-9.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1757977/image/planos-cha2515-4.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1757977/image/planos-cha2515-5.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1757977/image/planos-cha2515-6.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1757977/image/planos-cha2515-7.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1757977/image/planos-cha2515-8.jpg"
+      ],
+      "image": "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1757977/image/img-3.jpg"
     },
     {
       "id": "1756763",
