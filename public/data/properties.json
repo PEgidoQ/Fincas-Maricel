@@ -1,13 +1,115 @@
 {
-  "lastSync": "2026-12-24T21:24:03.540Z",
+  "lastSync": "2026-12-25T01:37:49.518Z",
   "source": "inmoweb-xml",
-  "total": 146,
+  "total": 147,
   "counts": {
     "venta": 133,
-    "alquiler": 13,
+    "alquiler": 14,
     "featured": 35
   },
   "properties": [
+    {
+      "id": "1805482",
+      "reference": "CHA2601",
+      "slug": "cha2601-chalet-con-parking-y-piscina-en-alquiler-sitges",
+      "url": "propiedades/cha2601-chalet-con-parking-y-piscina-en-alquiler-sitges.html",
+      "updatedAt": "24/12/2026 12:56",
+      "operation": "Alquiler",
+      "operationKey": "alquiler",
+      "type": "Casa / Chalet",
+      "title": "CHALET CON PARKING Y PISCINA EN ALQUILER - SITGES",
+      "description": "Fincas Maricel presenta esta amplia casa en alquiler de larga duración, ubicada en la zona residencial de Aiguadolç, en Sitges, a pocos minutos del puerto deportivo y de la playa.\r\n\r\nCon una superficie de 117 m² útiles, la vivienda se distribuye en dos plantas, diferenciando la zona de día y la zona de noche.\r\n* En la planta principal encontramos un amplio salón comedor y una cocina independiente totalmente equipada, ambos con salida a una espaciosa terraza con orientación sur. Esta planta dispone también de un aseo de cortesía.\r\n* En la planta superior se sitúa la zona de noche, compuesta por cuatro dormitorios y dos baños completos, uno de ellos en suite.\r\n* En el sótano dispone de un amplio garaje con capacidad para tres vehículos, zona de lavandería y un altillo .\r\n* En la planta de cubierta encontramos un amplio solárium privado, ideal para disfrutar del clima mediterráneo.\r\nLa comunidad dispone de piscina, gimnasio y pista de tenis comunitarios.\r\nUna vivienda ideal para quienes buscan amplitud, comodidad y tranquilidad en una de las zonas residenciales más atractivas de Sitges.\r\n\r\n¡Contacte con Fincas Maricel para más información y concertar una visita!\r\n\r\nInformación de Transparencia (Ley 12/2023 y 11/2025):\r\nIndice de ref. estatal precio del alquiler :  ____________\r\nRenta contrato anterior: ___________€/mes (IPC no incluido)\r\n1. Precio del alquiler: 2.100€/mes, IBI y gastos comunitarios a cargo del propietario.\r\n2. Basuras y suministros a cargo del inquilino.\r\n3. La propiedad es un gran tenedor: NO\r\n4. Referencia cédula habitabilidad CH: _________________\r\n5. Certificado Energético CEE Ref. ___________________\r\n6. Certificado de Amianto CA ________ (presencia o ausencia de materiales que contienen amianto.\r\n7. Fianza: 1 meses / Garantía adicional a pactar.\r\nNúmero registre AICAT: 13.671\r\nNúmero registre API: 4.120[IW]",
+      "translations": {
+        "cat": {
+          "title": "XALET AMB PARKING I PISCINA A LLOGUER - SITGES",
+          "description": "Fincas Maricel presenta aquesta àmplia casa de lloguer de llarga durada, ubicada a la zona residencial d'Aiguadolç, a Sitges, a pocs minuts del port esportiu i de la platja.\r\n\r\nAmb una superfície de 117 m² útils, la vivenda es distribueix en dues plantes, diferenciant la zona de dia i la zona de nit.\r\n* A la planta principal trobem un ampli saló menjador i una cuina independent totalment equipada, tots dos amb sortida a una espaiosa terrassa amb orientació sud. Aquesta planta també disposa d'un lavabo de cortesia.\r\n* A la planta superior se situa la zona de nit, composta per quatre dormitoris i dos banys complets, un d'ells en suite.\r\n* Al soterrani disposa d'un ampli garatge amb capacitat per a tres vehicles, zona de bugaderia i un altell.\r\n* A la planta de coberta trobem un ampli solàrium privat, ideal per gaudir del clima mediterrani.\r\nLa comunitat disposa de piscina, gimnàs i pista de tennis comunitaris.\r\nUn habitatge ideal per als que busquen amplitud, comoditat i tranquil·litat en una de les zones residencials més atractives de Sitges.\r\n\r\nContacti amb Fincas Maricel per a més informació i concertar una visita![IW]"
+        },
+        "gb": {
+          "title": "VILLA FOR RENT WITH PARKING AND SWIMMING POOL – SITGES",
+          "description": "Fincas Maricel presents this spacious house for long-term rent, located in the residential area of ​​Aiguadolç in Sitges, just minutes away from the marina and the beach.\r\n\r\nWith a usable area of ​​117 m², the property is spread over two floors, clearly separating the living areas from the sleeping quarters.\r\n* The main floor features a large living-dining room and a fully equipped, independent kitchen; both offer access to a spacious, south-facing terrace. This floor also includes a guest toilet.\r\n* The upper floor houses the sleeping area, consisting of four bedrooms and two full bathrooms, one of which is an en-suite.\r\n* The basement level includes a large garage with space for three vehicles, a laundry area, and a mezzanine storage space.\r\n* The rooftop level features a large private solarium—perfect for enjoying the Mediterranean climate.\r\nThe residential complex offers a communal swimming pool, a gym, and a tennis court.\r\nAn ideal home for those seeking space, comfort, and tranquility in one of the most attractive residential areas in Sitges.\r\n\r\nContact Fincas Maricel for more information or to arrange a viewing![IW]"
+        },
+        "es": {
+          "title": "CHALET CON PARKING Y PISCINA EN ALQUILER - SITGES",
+          "description": "Fincas Maricel presenta esta amplia casa en alquiler de larga duración, ubicada en la zona residencial de Aiguadolç, en Sitges, a pocos minutos del puerto deportivo y de la playa.\r\n\r\nCon una superficie de 117 m² útiles, la vivienda se distribuye en dos plantas, diferenciando la zona de día y la zona de noche.\r\n* En la planta principal encontramos un amplio salón comedor y una cocina independiente totalmente equipada, ambos con salida a una espaciosa terraza con orientación sur. Esta planta dispone también de un aseo de cortesía.\r\n* En la planta superior se sitúa la zona de noche, compuesta por cuatro dormitorios y dos baños completos, uno de ellos en suite.\r\n* En el sótano dispone de un amplio garaje con capacidad para tres vehículos, zona de lavandería y un altillo .\r\n* En la planta de cubierta encontramos un amplio solárium privado, ideal para disfrutar del clima mediterráneo.\r\nLa comunidad dispone de piscina, gimnasio y pista de tenis comunitarios.\r\nUna vivienda ideal para quienes buscan amplitud, comodidad y tranquilidad en una de las zonas residenciales más atractivas de Sitges.\r\n\r\n¡Contacte con Fincas Maricel para más información y concertar una visita!\r\n\r\nInformación de Transparencia (Ley 12/2023 y 11/2025):\r\nIndice de ref. estatal precio del alquiler :  ____________\r\nRenta contrato anterior: ___________€/mes (IPC no incluido)\r\n1. Precio del alquiler: 2.100€/mes, IBI y gastos comunitarios a cargo del propietario.\r\n2. Basuras y suministros a cargo del inquilino.\r\n3. La propiedad es un gran tenedor: NO\r\n4. Referencia cédula habitabilidad CH: _________________\r\n5. Certificado Energético CEE Ref. ___________________\r\n6. Certificado de Amianto CA ________ (presencia o ausencia de materiales que contienen amianto.\r\n7. Fianza: 1 meses / Garantía adicional a pactar.\r\nNúmero registre AICAT: 13.671\r\nNúmero registre API: 4.120[IW]"
+        },
+        "fr": {
+          "title": "MAISON AVEC PARKING ET PISCINE À LOUER - SITGES",
+          "description": "Fincas Maricel propose cette vaste maison en location longue durée, située dans le quartier résidentiel d'Aiguadolç, à Sitges, à quelques minutes du port de plaisance et de la plage.\r\n\r\nD'une surface utile de 117 m², la maison est répartie sur deux niveaux, séparant l'espace jour de l'espace nuit.\r\n* Le rez-de-chaussée comprend un grand salon-salle à manger et une cuisine indépendante entièrement équipée ; les deux pièces donnent accès à une spacieuse terrasse orientée plein sud. Ce niveau dispose également de toilettes de courtoisie.\r\n* L'étage supérieur est dédié à l'espace nuit, composé de quatre chambres et de deux salles de bain complètes, dont une en suite.\r\n* Le sous-sol abrite un grand garage pouvant accueillir trois véhicules, un espace buanderie ainsi qu'une mezzanine.\r\n* Au sommet de la maison se trouve un vaste solarium privé, idéal pour profiter du climat méditerranéen.\r\nLa résidence propose des équipements communs tels qu'une piscine, une salle de sport et un court de tennis.\r\nUne propriété idéale pour ceux qui recherchent de l'espace, du confort et de la tranquillité dans l'un des quartiers résidentiels les plus prisés de Sitges.\r\n\r\nContactez Fincas Maricel pour plus d'informations et pour organiser une visite ![IW]"
+        }
+      },
+      "price": 2100,
+      "priceFormatted": "2100 €/mes",
+      "bedrooms": 4,
+      "bathrooms": 2,
+      "area": 190,
+      "usefulArea": 117,
+      "lotSize": 0,
+      "yearBuilt": "1997",
+      "yearRemodeled": "",
+      "location": {
+        "zone": "Cases Noves",
+        "city": "Sitges",
+        "postalCode": "08870",
+        "province": "Barcelona",
+        "country": "ES",
+        "address": "Cases Noves, Sitges, 08870, Barcelona, ES"
+      },
+      "features": {
+        "parking": false,
+        "ascensor": false,
+        "piscina": false,
+        "balcon": false,
+        "terraza": false,
+        "vistasAlMar": false
+      },
+      "tags": [],
+      "featured": false,
+      "images": [
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/436f67f5-da55-4f4f-b287-ef18669dc4d9.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/b156304b-c73a-4094-af44-88c0adc01dac.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/a5aac26d-592b-474f-b470-7661e1edb194.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/bdaa3633-86da-4c35-a0ec-d0c2b560a654.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/745e1e5c-ea29-4e8d-a42e-1c28cc635a1b.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/14720c5c-a309-4473-b6fa-5e588eb1827c.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/94df6316-c8d7-494c-bea8-8f443bcf3352.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/ce82d01b-373e-428a-8ccc-9fbe2a691a93.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/185fa123-a49c-4b57-8582-42de8e5000ee.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/bfbc50ad-d9d7-4fde-8401-ae1eb64d2667.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/a774ea46-aa4f-45f3-a464-82e88c26c470.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/ea6f90bd-e9b8-413f-b4e5-99233931fd57.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/8cdb3ca8-3706-497b-8c4c-f04061bb2e5d.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/1338c548-cfac-4295-9988-204d04d191d7.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/e0550e77-ce29-48ad-93a7-c1c1664e3f61.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/7b2dc333-23fd-4fc2-816d-dcd9782eda68.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/049392ae-3fdb-4fb0-b30e-e0406aea9296.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/238e8e23-6602-4dae-b1b3-ed66fccffdda.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/5863e830-eb15-4fbb-9048-3995408d726a.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/3d18e90e-61ba-412a-b7c2-92d00666fe21.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/1bfdd4dd-bebc-4564-bfec-29baafec72ca.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/bc36262d-4fe5-483f-82ed-c6ce49c9e039.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/fdfa3421-8dd3-4dd9-b4e0-04bbf1289ab0.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/47b07e00-0534-44cc-9cc9-23e14712142b.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/5e71cbf3-a799-4a44-9af6-ad2ab76df964.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/2a2c5928-a936-4f8c-a8f8-6482f62ac05d.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/306ee8d7-f9c7-4d6b-9595-485e1c665266.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/51a2787c-609c-4bbe-b2ab-ef79b08d4dbd.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/4a539cca-e67c-47dc-9153-2c8dec957a11_2.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/02929ad6-95dc-4ace-8c58-dead40aa50d8.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/c6468480-5e2d-4f6f-83e1-a2c67cfb7440.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/660168e1-cf1f-485e-9701-bcf7d2e9e741.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/3da0ba7e-db6e-4ca5-8989-78b1ba55b2a1.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/019aff74-4a91-437d-8531-9d033389c68d.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/876b93c4-f284-45b2-9c39-391531ab648e.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/c426e229-8e04-4c0c-86b5-c01ea0211b4a.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/94706db6-7c86-4989-82d5-490df6f297c9.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/e6ce6dbd-d6b5-419b-84d8-d5ecac9d8143.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/2d73a5c4-6053-4234-b112-140d511e2ecd.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/2dff48d1-c16d-4aa4-8cf3-1379dc27fa9d.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/5b781a38-19f1-42e3-b4ae-bc3110b7785d.jpg",
+        "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/1338c548-cfac-4295-9988-204d04d191d7_2.jpg"
+      ],
+      "image": "https://storage.googleapis.com/static.inmoweb.es/clients/660/property/1805482/image/436f67f5-da55-4f4f-b287-ef18669dc4d9.jpg"
+    },
     {
       "id": "1804936",
       "reference": "PIS2599",
@@ -9970,7 +10072,7 @@
       "reference": "SOL2173",
       "slug": "sol2173-solar-urbano-en-quint-mat-sitges",
       "url": "propiedades/sol2173-solar-urbano-en-quint-mat-sitges.html",
-      "updatedAt": "12/11/2026 16:44",
+      "updatedAt": "24/12/2026 10:17",
       "operation": "Venta",
       "operationKey": "venta",
       "type": "Solar Urbano",
@@ -9979,7 +10081,7 @@
       "translations": {
         "cat": {
           "title": "SOLAR URBÀ A QUINT-MAT ​​SITGES.",
-          "description": "En venda solar urbà de 491,15 m2 a la residencial zona de Quint-Mar Sitges.\r\nLa primera meitat del solar és pràcticament plana La segona meitat puja fins aproximadament 5 m des del nivell de carrer.\r\n** Sitges és un poble blanc, d'antics pescadors, a la vora del Mediterrani. A 30 quilòmetres de l?aeroport de Barcelona, ​​accessible per autopista, avui és un centre turístic de projecció internacional. Pioner del turisme des dels anys 20 del segle XX. Tolerant i hospitalari. Compte amb port esportiu i camp de golf de 18 forats. Gaudeix d´un clima excepcional, suau al´hivern i càlid al´estiu. Els seus 4 quilòmetres de platges d'or llueixen bandera blava per la qualitat de les aigües. Al seu Passeig Marítim creixen les mansions modernistes i els hotels de luxe. Sitges ofereix un calendari anual d´esdeveniments atractius: culturals com el Festival de Cinema Fantàstic i el de Música de Terramar; lúdics com el Carnestoltes, el Ral·li de Cotxes Antics o la Festa de la Verema, tradicionals com la Festa Major, gastronòmics, esportius i socials. Sitges és la perla de la Mediterrània.[IW]"
+          "description": "En venda solar urbà de 491,15 m2 a la residencial zona de Quint-Mar Sitges.\r\nLa primera meitat del solar és pràcticament plana La segona meitat puja fins aproximadament 5 m des del nivell de carrer.\r\n** Sitges és un poble blanc, d'antics pescadors, a la vora del Mediterrani. A 30 quilòmetres de l?aeroport de Barcelona, ​​accessible per autopista, avui és un centre turístic de projecció internacional. Pioner del turisme des dels anys 20 del segle XX. Tolerant i hospitalari. Compte amb port esportiu i camp de golf de 18 forats. Gaudeix d'un clima excepcional, suau al'hivern i càlid al'estiu. Els seus 4 quilòmetres de platges d'or llueixen bandera blava per la qualitat de les aigües. Al seu Passeig Marítim creixen les mansions modernistes i els hotels de luxe. Sitges ofereix un calendari anual d'esdeveniments atractius: culturals com el Festival de Cinema Fantàstic i el de Música de Terramar; lúdics com el Carnestoltes, el Ral·li de Cotxes Antics o la Festa de la Verema, tradicionals com la Festa Major, gastronòmics, esportius i socials. Sitges és la perla de la Mediterrània.[IW]"
         },
         "gb": {
           "title": "URBAN PLOT IN QUINT-MAT ​​SITGES.",
@@ -10004,12 +10106,12 @@
       "yearBuilt": "",
       "yearRemodeled": "",
       "location": {
-        "zone": "QUINT-MAR",
+        "zone": "Quint Mar",
         "city": "Sitges",
         "postalCode": "08870",
         "province": "Barcelona",
         "country": "ES",
-        "address": "QUINT-MAR, Sitges, 08870, Barcelona, ES"
+        "address": "Quint Mar, Sitges, 08870, Barcelona, ES"
       },
       "features": {
         "parking": false,
