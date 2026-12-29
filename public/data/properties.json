@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-28T20:40:35.652Z",
+  "lastSync": "2026-12-29T03:31:44.520Z",
   "source": "inmoweb-xml",
   "total": 147,
   "counts": {
@@ -13,7 +13,7 @@
       "reference": "CHA2601",
       "slug": "cha2601-chalet-con-parking-y-piscina-en-alquiler-sitges",
       "url": "propiedades/cha2601-chalet-con-parking-y-piscina-en-alquiler-sitges.html",
-      "updatedAt": "24/12/2026 12:56",
+      "updatedAt": "28/12/2026 19:44",
       "operation": "Alquiler",
       "operationKey": "alquiler",
       "type": "Casa / Chalet",
@@ -37,8 +37,8 @@
           "description": "Fincas Maricel propose cette vaste maison en location longue durée, située dans le quartier résidentiel d'Aiguadolç, à Sitges, à quelques minutes du port de plaisance et de la plage.\r\n\r\nD'une surface utile de 117 m², la maison est répartie sur deux niveaux, séparant l'espace jour de l'espace nuit.\r\n* Le rez-de-chaussée comprend un grand salon-salle à manger et une cuisine indépendante entièrement équipée ; les deux pièces donnent accès à une spacieuse terrasse orientée plein sud. Ce niveau dispose également de toilettes de courtoisie.\r\n* L'étage supérieur est dédié à l'espace nuit, composé de quatre chambres et de deux salles de bain complètes, dont une en suite.\r\n* Le sous-sol abrite un grand garage pouvant accueillir trois véhicules, un espace buanderie ainsi qu'une mezzanine.\r\n* Au sommet de la maison se trouve un vaste solarium privé, idéal pour profiter du climat méditerranéen.\r\nLa résidence propose des équipements communs tels qu'une piscine, une salle de sport et un court de tennis.\r\nUne propriété idéale pour ceux qui recherchent de l'espace, du confort et de la tranquillité dans l'un des quartiers résidentiels les plus prisés de Sitges.\r\n\r\nContactez Fincas Maricel pour plus d'informations et pour organiser une visite ![IW]"
         }
       },
-      "price": 2100,
-      "priceFormatted": "2100 €/mes",
+      "price": 0,
+      "priceFormatted": "Consultar",
       "bedrooms": 4,
       "bathrooms": 2,
       "area": 190,
